@@ -1,5 +1,6 @@
 node_modules/
 erp/node_modules/
+.vercel
 .DS_Store
 .env
 .env.*
@@ -11,3 +12,4 @@ erp/data/erp.sqlite-wal
 erp/data/erp.sqlite-shm
 erp/data/erp.sqlite-journal
 erp/data/erp-verify-test.sqlite*
+.env*

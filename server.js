@@ -100,8 +100,20 @@ export function createApp() {
     return cats.includes('notice') || cats.includes('notices') || cats.includes('announcement');
   });
 
-  // 1. Static assets from public/
-  app.use(express.static(PUBLIC_DIR, { maxAge: '1d' }));
+  // 1. Static assets from public/ (served via Edge CDN on Vercel)
+  if (!process.env.VERCEL) {
+    app.use(express.static(PUBLIC_DIR, { maxAge: '1d' }));
+  }
+
+  const tryPersistCache = async (diskPath, content, encoding) => {
+    if (process.env.VERCEL) return;
+    try {
+      await fs.mkdir(path.dirname(diskPath), { recursive: true });
+      await fs.writeFile(diskPath, content, encoding);
+    } catch {
+      // Ignore read-only filesystem errors
+    }
+  };
 
   // 2. Transparent asset cache-through middleware for /wp-content/*, /wp-includes/*, /api/image/*
   app.use(async (req, res, next) => {
@@ -123,13 +135,15 @@ export function createApp() {
     const diskPath = path.resolve(PUBLIC_DIR, rel);
     if (!diskPath.startsWith(PUBLIC_DIR)) return res.status(403).end();
 
-    try {
-      const data = await fs.readFile(diskPath);
-      const ext = path.extname(diskPath).toLowerCase();
-      if (MIME_MAP[ext]) res.type(MIME_MAP[ext]);
-      return res.send(data);
-    } catch {
-      // Cache-through fetch from origin once
+    if (!process.env.VERCEL) {
+      try {
+        const data = await fs.readFile(diskPath);
+        const ext = path.extname(diskPath).toLowerCase();
+        if (MIME_MAP[ext]) res.type(MIME_MAP[ext]);
+        return res.send(data);
+      } catch {
+        // Cache-through fetch from origin once
+      }
     }
 
     try {
@@ -143,22 +157,21 @@ export function createApp() {
       if (!upstream.ok) {
         return res.status(upstream.status).end();
       }
-      await fs.mkdir(path.dirname(diskPath), { recursive: true });
       const ext = path.extname(diskPath).toLowerCase();
       if (ext === '.css') {
         const css = rewriteCss(await upstream.text(), decoded);
-        await fs.writeFile(diskPath, css, 'utf8');
+        await tryPersistCache(diskPath, css, 'utf8');
         res.type(MIME_MAP['.css']);
         return res.send(css);
       }
       if (ext === '.js') {
         const js = rewriteJs(await upstream.text());
-        await fs.writeFile(diskPath, js, 'utf8');
+        await tryPersistCache(diskPath, js, 'utf8');
         res.type(MIME_MAP['.js']);
         return res.send(js);
       }
       const buf = Buffer.from(await upstream.arrayBuffer());
-      await fs.writeFile(diskPath, buf);
+      await tryPersistCache(diskPath, buf);
       if (MIME_MAP[ext]) res.type(MIME_MAP[ext]);
       else if (upstream.headers.get('content-type')) res.type(upstream.headers.get('content-type'));
       return res.send(buf);
@@ -315,11 +328,13 @@ export function createApp() {
   return app;
 }
 
+const defaultApp = createApp();
+export default defaultApp;
+
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isMain) {
   const PORT = Number(process.env.PORT) || 3000;
-  const app = createApp();
-  app.listen(PORT, '127.0.0.1', () => {
+  defaultApp.listen(PORT, '127.0.0.1', () => {
     console.log(`Uttara University local server running at http://127.0.0.1:${PORT}/`);
   });
 }

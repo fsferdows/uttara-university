@@ -10,7 +10,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.resolve(__dirname, '../data');
 const FACULTY_DIR = path.join(DATA_DIR, 'faculty');
 const EMPLOYEES_CACHE_DIR = path.join(DATA_DIR, 'employees');
-const SUBMISSIONS_PATH = path.join(DATA_DIR, 'submissions.json');
+const SUBMISSIONS_PATH = process.env.VERCEL ? '/tmp/uu-submissions.json' : path.join(DATA_DIR, 'submissions.json');
 const ORIGIN = 'https://www.uttara.ac.bd';
 
 function loadJsonSync(filePath, fallback) {
@@ -155,8 +155,12 @@ export function createApiRouter() {
         const html = await upstream.text();
         if (html.length > 5000 && !html.includes('Employee not found')) {
           const rewritten = rewriteHtml(html);
-          await fs.mkdir(EMPLOYEES_CACHE_DIR, { recursive: true });
-          await fs.writeFile(cacheFile, rewritten, 'utf8');
+          try {
+            await fs.mkdir(EMPLOYEES_CACHE_DIR, { recursive: true });
+            await fs.writeFile(cacheFile, rewritten, 'utf8');
+          } catch {
+            // Ignore read-only filesystem errors in serverless environments
+          }
           return res.type('html').send(rewritten);
         }
       }
