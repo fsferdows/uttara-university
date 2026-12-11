@@ -1,0 +1,32 @@
+{
+  "name": "uttara-university-website",
+  "version": "1.0.0",
+  "description": "Complete faithful local reconstruction of https://www.uttara.ac.bd/",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "sync": "node scripts/sync-site.mjs",
+    "sync:news": "node scripts/sync-news-events.mjs",
+    "verify": "node scripts/verify-site.mjs",
+    "start:erp": "npm --prefix erp start",
+    "sync:erp": "npm --prefix erp run sync",
+    "migrate:erp": "npm --prefix erp run migrate",
+    "verify:erp": "npm --prefix erp run verify"
+  },
+  "author": {
+    "name": "FS FERDOWS",
+    "email": "fsferdows@icloud.com",
+    "url": "https://github.com/fsferdows"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fsferdows/uttara-university.git"
+  },
+  "homepage": "https://github.com/fsferdows/uttara-university#readme",
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "compression": "^1.8.0",
+    "express": "^4.21.2"
+  }
+}

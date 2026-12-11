@@ -1,0 +1,2652 @@
+[
+  {
+    "id": 13878,
+    "slug": "quality-policy",
+    "link": "https://www.uttara.ac.bd/quality-policy/",
+    "title": {
+      "rendered": "Quality Policy"
+    },
+    "parent": 0,
+    "menu_order": 1
+  },
+  {
+    "id": 13768,
+    "slug": "research-area-mapping",
+    "link": "https://www.uttara.ac.bd/department-of-english/research-area-mapping/",
+    "title": {
+      "rendered": "Research Area Mapping"
+    },
+    "parent": 36,
+    "menu_order": 194
+  },
+  {
+    "id": 13734,
+    "slug": "faculty-search",
+    "link": "https://www.uttara.ac.bd/faculty-search/",
+    "title": {
+      "rendered": "Faculty Search"
+    },
+    "parent": 0,
+    "menu_order": 2
+  },
+  {
+    "id": 13381,
+    "slug": "public-access-to-open-spaces-and-green-spaces-policy",
+    "link": "https://www.uttara.ac.bd/public-access-to-open-spaces-and-green-spaces-policy/",
+    "title": {
+      "rendered": "Public Access to Open Spaces and Green Spaces Policy"
+    },
+    "parent": 0,
+    "menu_order": 3
+  },
+  {
+    "id": 13258,
+    "slug": "stakeholder-identification-and-engagement-policy",
+    "link": "https://www.uttara.ac.bd/stakeholder-identification-and-engagement-policy/",
+    "title": {
+      "rendered": "Stakeholder Identification and Engagement Policy"
+    },
+    "parent": 0,
+    "menu_order": 48
+  },
+  {
+    "id": 13256,
+    "slug": "education-for-sdgs-commitment",
+    "link": "https://www.uttara.ac.bd/education-for-sdgs-commitment/",
+    "title": {
+      "rendered": "Education for SDGs Commitment"
+    },
+    "parent": 0,
+    "menu_order": 49
+  },
+  {
+    "id": 13254,
+    "slug": "divestment-policy",
+    "link": "https://www.uttara.ac.bd/divestment-policy/",
+    "title": {
+      "rendered": "Divestment Policy"
+    },
+    "parent": 0,
+    "menu_order": 50
+  },
+  {
+    "id": 13252,
+    "slug": "disposable-policy-extensions-to-outsourced-services",
+    "link": "https://www.uttara.ac.bd/disposable-policy-extensions-to-outsourced-services/",
+    "title": {
+      "rendered": "Disposable Policy: Extensions to Outsourced Services"
+    },
+    "parent": 0,
+    "menu_order": 51
+  },
+  {
+    "id": 13249,
+    "slug": "disability-accommodation-policy",
+    "link": "https://www.uttara.ac.bd/disability-accommodation-policy/",
+    "title": {
+      "rendered": "Disability Accommodation Policy"
+    },
+    "parent": 0,
+    "menu_order": 52
+  },
+  {
+    "id": 13247,
+    "slug": "clean-energy-policy-support-policy",
+    "link": "https://www.uttara.ac.bd/clean-energy-policy-support-policy/",
+    "title": {
+      "rendered": "Clean Energy Policy Support Policy"
+    },
+    "parent": 0,
+    "menu_order": 53
+  },
+  {
+    "id": 13245,
+    "slug": "carbon-neutrality-commitment",
+    "link": "https://www.uttara.ac.bd/carbon-neutrality-commitment/",
+    "title": {
+      "rendered": "Carbon Neutrality Commitment"
+    },
+    "parent": 0,
+    "menu_order": 54
+  },
+  {
+    "id": 13243,
+    "slug": "anti-discrimination-and-anti-harassment-policy",
+    "link": "https://www.uttara.ac.bd/anti-discrimination-and-anti-harassment-policy/",
+    "title": {
+      "rendered": "Anti-Discrimination and Anti-Harassment Policy"
+    },
+    "parent": 0,
+    "menu_order": 55
+  },
+  {
+    "id": 13241,
+    "slug": "alien-species-policy",
+    "link": "https://www.uttara.ac.bd/alien-species-policy/",
+    "title": {
+      "rendered": "Alien Species Policy"
+    },
+    "parent": 0,
+    "menu_order": 56
+  },
+  {
+    "id": 13239,
+    "slug": "academic-freedom-policy",
+    "link": "https://www.uttara.ac.bd/academic-freedom-policy/",
+    "title": {
+      "rendered": "Academic Freedom Policy"
+    },
+    "parent": 0,
+    "menu_order": 57
+  },
+  {
+    "id": 13352,
+    "slug": "sdg-reporting-policy",
+    "link": "https://www.uttara.ac.bd/sdg-reporting-policy/",
+    "title": {
+      "rendered": "SDG Reporting Policy"
+    },
+    "parent": 0,
+    "menu_order": 4
+  },
+  {
+    "id": 13348,
+    "slug": "sdg-17-policies",
+    "link": "https://www.uttara.ac.bd/sdg-17-policies/",
+    "title": {
+      "rendered": "SDG-17 Policies"
+    },
+    "parent": 0,
+    "menu_order": 5
+  },
+  {
+    "id": 13346,
+    "slug": "freedom-of-expression-policy",
+    "link": "https://www.uttara.ac.bd/freedom-of-expression-policy/",
+    "title": {
+      "rendered": "Freedom of Expression Policy"
+    },
+    "parent": 0,
+    "menu_order": 6
+  },
+  {
+    "id": 13343,
+    "slug": "sdg-16-policies",
+    "link": "https://www.uttara.ac.bd/sdg-16-policies/",
+    "title": {
+      "rendered": "SDG-16 Policies"
+    },
+    "parent": 0,
+    "menu_order": 7
+  },
+  {
+    "id": 13341,
+    "slug": "sdg-15-policies",
+    "link": "https://www.uttara.ac.bd/sdg-15-policies/",
+    "title": {
+      "rendered": "SDG-15 Policies"
+    },
+    "parent": 0,
+    "menu_order": 8
+  },
+  {
+    "id": 13339,
+    "slug": "sdg-14-policies",
+    "link": "https://www.uttara.ac.bd/sdg-14-policies/",
+    "title": {
+      "rendered": "SDG-14 Policies"
+    },
+    "parent": 0,
+    "menu_order": 9
+  },
+  {
+    "id": 13337,
+    "slug": "uttara-university-climate-action-plan-and-carbon-management-policy",
+    "link": "https://www.uttara.ac.bd/uttara-university-climate-action-plan-and-carbon-management-policy/",
+    "title": {
+      "rendered": "Uttara University Climate Action Plan and Carbon Management Policy"
+    },
+    "parent": 0,
+    "menu_order": 10
+  },
+  {
+    "id": 13335,
+    "slug": "sdg-13-policies",
+    "link": "https://www.uttara.ac.bd/sdg-13-policies/",
+    "title": {
+      "rendered": "SDG-13 Policies"
+    },
+    "parent": 0,
+    "menu_order": 11
+  },
+  {
+    "id": 13333,
+    "slug": "sdg-12-policies",
+    "link": "https://www.uttara.ac.bd/sdg-12-policies/",
+    "title": {
+      "rendered": "SDG-12 Policies"
+    },
+    "parent": 0,
+    "menu_order": 12
+  },
+  {
+    "id": 13331,
+    "slug": "sdg-11-policies",
+    "link": "https://www.uttara.ac.bd/sdg-11-policies/",
+    "title": {
+      "rendered": "SDG-11 Policies"
+    },
+    "parent": 0,
+    "menu_order": 13
+  },
+  {
+    "id": 13329,
+    "slug": "sdg-10-policies",
+    "link": "https://www.uttara.ac.bd/sdg-10-policies/",
+    "title": {
+      "rendered": "SDG-10 Policies"
+    },
+    "parent": 0,
+    "menu_order": 14
+  },
+  {
+    "id": 13327,
+    "slug": "sdg-9-policies",
+    "link": "https://www.uttara.ac.bd/sdg-9-policies/",
+    "title": {
+      "rendered": "SDG-9 Policies"
+    },
+    "parent": 0,
+    "menu_order": 15
+  },
+  {
+    "id": 13325,
+    "slug": "sdg-8-policies",
+    "link": "https://www.uttara.ac.bd/sdg-8-policies/",
+    "title": {
+      "rendered": "SDG-8 Policies"
+    },
+    "parent": 0,
+    "menu_order": 16
+  },
+  {
+    "id": 13323,
+    "slug": "sdg-7-policies",
+    "link": "https://www.uttara.ac.bd/sdg-7-policies/",
+    "title": {
+      "rendered": "SDG-7 Policies"
+    },
+    "parent": 0,
+    "menu_order": 17
+  },
+  {
+    "id": 13321,
+    "slug": "sdg-6-policies",
+    "link": "https://www.uttara.ac.bd/sdg-6-policies/",
+    "title": {
+      "rendered": "SDG-6 Policies"
+    },
+    "parent": 0,
+    "menu_order": 18
+  },
+  {
+    "id": 13319,
+    "slug": "non-discrimination-and-equal-employment-opportunity-policy",
+    "link": "https://www.uttara.ac.bd/non-discrimination-and-equal-employment-opportunity-policy/",
+    "title": {
+      "rendered": "Non-Discrimination and Equal Employment Opportunity Policy"
+    },
+    "parent": 0,
+    "menu_order": 20
+  },
+  {
+    "id": 13317,
+    "slug": "sdg-5-policies",
+    "link": "https://www.uttara.ac.bd/sdg-5-policies/",
+    "title": {
+      "rendered": "SDG-5 Policies"
+    },
+    "parent": 0,
+    "menu_order": 19
+  },
+  {
+    "id": 13315,
+    "slug": "whistleblower-policy",
+    "link": "https://www.uttara.ac.bd/whistleblower-policy/",
+    "title": {
+      "rendered": "Whistleblower Policy"
+    },
+    "parent": 0,
+    "menu_order": 21
+  },
+  {
+    "id": 13313,
+    "slug": "water-reuse-policy",
+    "link": "https://www.uttara.ac.bd/water-reuse-policy/",
+    "title": {
+      "rendered": "Water Reuse Policy"
+    },
+    "parent": 0,
+    "menu_order": 22
+  },
+  {
+    "id": 13311,
+    "slug": "marine-and-water-pollution-prevention-policy",
+    "link": "https://www.uttara.ac.bd/marine-and-water-pollution-prevention-policy/",
+    "title": {
+      "rendered": "Marine and Water Pollution Prevention Policy"
+    },
+    "parent": 0,
+    "menu_order": 23
+  },
+  {
+    "id": 13309,
+    "slug": "biodiversity-conservation-land-restoration-and-sustainable-use-policy",
+    "link": "https://www.uttara.ac.bd/biodiversity-conservation-land-restoration-and-sustainable-use-policy/",
+    "title": {
+      "rendered": "Biodiversity Conservation, Land Restoration and Sustainable Use Policy"
+    },
+    "parent": 0,
+    "menu_order": 24
+  },
+  {
+    "id": 13307,
+    "slug": "sustainable-aquatic-food-policy",
+    "link": "https://www.uttara.ac.bd/sustainable-aquatic-food-policy/",
+    "title": {
+      "rendered": "Sustainable Aquatic Food Policy"
+    },
+    "parent": 0,
+    "menu_order": 25
+  },
+  {
+    "id": 13305,
+    "slug": "students-union-policy",
+    "link": "https://www.uttara.ac.bd/students-union-policy/",
+    "title": {
+      "rendered": "Students Union Policy"
+    },
+    "parent": 0,
+    "menu_order": 26
+  },
+  {
+    "id": 13303,
+    "slug": "sustainable-building-and-renovation-standards-policy",
+    "link": "https://www.uttara.ac.bd/sustainable-building-and-renovation-standards-policy/",
+    "title": {
+      "rendered": "Sustainable Building and Renovation Standards Policy"
+    },
+    "parent": 0,
+    "menu_order": 27
+  },
+  {
+    "id": 13301,
+    "slug": "sustainable-commuting-and-remote-working-policy",
+    "link": "https://www.uttara.ac.bd/sustainable-commuting-and-remote-working-policy/",
+    "title": {
+      "rendered": "Sustainable Commuting and Remote Working Policy"
+    },
+    "parent": 0,
+    "menu_order": 28
+  },
+  {
+    "id": 13297,
+    "slug": "transparency-and-public-information-policy",
+    "link": "https://www.uttara.ac.bd/transparency-and-public-information-policy/",
+    "title": {
+      "rendered": "Transparency and Public Information Policy"
+    },
+    "parent": 0,
+    "menu_order": 29
+  },
+  {
+    "id": 13295,
+    "slug": "protected-species-policy",
+    "link": "https://www.uttara.ac.bd/protected-species-policy/",
+    "title": {
+      "rendered": "Protected Species Policy"
+    },
+    "parent": 0,
+    "menu_order": 30
+  },
+  {
+    "id": 13293,
+    "slug": "outreach-events-and-programs-policy",
+    "link": "https://www.uttara.ac.bd/outreach-events-and-programs-policy/",
+    "title": {
+      "rendered": "Outreach Events and Programs Policy"
+    },
+    "parent": 0,
+    "menu_order": 31
+  },
+  {
+    "id": 13291,
+    "slug": "university-principles-on-corruption-and-bribery",
+    "link": "https://www.uttara.ac.bd/university-principles-on-corruption-and-bribery/",
+    "title": {
+      "rendered": "University Principles on Corruption and Bribery"
+    },
+    "parent": 0,
+    "menu_order": 32
+  },
+  {
+    "id": 13289,
+    "slug": "policy-waste-disposal-hazardous-materials-policy",
+    "link": "https://www.uttara.ac.bd/policy-waste-disposal-hazardous-materials-policy/",
+    "title": {
+      "rendered": "Policy Waste Disposal &#8211; Hazardous Materials Policy"
+    },
+    "parent": 0,
+    "menu_order": 33
+  },
+  {
+    "id": 13287,
+    "slug": "policy-on-equivalent-rights-of-workers-in-outsourced-services",
+    "link": "https://www.uttara.ac.bd/policy-on-equivalent-rights-of-workers-in-outsourced-services/",
+    "title": {
+      "rendered": "Policy on Equivalent Rights of Workers in Outsourced Services"
+    },
+    "parent": 0,
+    "menu_order": 34
+  },
+  {
+    "id": 13285,
+    "slug": "policy-for-womens-applications-entry-and-participation",
+    "link": "https://www.uttara.ac.bd/policy-for-womens-applications-entry-and-participation/",
+    "title": {
+      "rendered": "Policy for Women&#8217;s Applications, Entry and Participation"
+    },
+    "parent": 0,
+    "menu_order": 35
+  },
+  {
+    "id": 13283,
+    "slug": "policy-for-minimization-of-plastic-use",
+    "link": "https://www.uttara.ac.bd/policy-for-minimization-of-plastic-use/",
+    "title": {
+      "rendered": "Policy for Minimization of Plastic Use"
+    },
+    "parent": 0,
+    "menu_order": 36
+  },
+  {
+    "id": 13281,
+    "slug": "policy-for-minimization-of-disposable-items",
+    "link": "https://www.uttara.ac.bd/policy-for-minimization-of-disposable-items/",
+    "title": {
+      "rendered": "Policy for Minimization of Disposable Items"
+    },
+    "parent": 0,
+    "menu_order": 37
+  },
+  {
+    "id": 13279,
+    "slug": "policy-against-forced-labor-modern-slavery-human-trafficking-and-child-labor",
+    "link": "https://www.uttara.ac.bd/policy-against-forced-labor-modern-slavery-human-trafficking-and-child-labor/",
+    "title": {
+      "rendered": "Policy against Forced Labor, Modern Slavery, Human Trafficking and Child Labor"
+    },
+    "parent": 0,
+    "menu_order": 38
+  },
+  {
+    "id": 13277,
+    "slug": "pay-scale-equity-policy",
+    "link": "https://www.uttara.ac.bd/pay-scale-equity-policy/",
+    "title": {
+      "rendered": "Pay Scale Equity Policy"
+    },
+    "parent": 0,
+    "menu_order": 39
+  },
+  {
+    "id": 13275,
+    "slug": "maternity-and-paternity-leave-policy",
+    "link": "https://www.uttara.ac.bd/maternity-and-paternity-leave-policy/",
+    "title": {
+      "rendered": "Maternity and Paternity Leave Policy"
+    },
+    "parent": 0,
+    "menu_order": 40
+  },
+  {
+    "id": 13273,
+    "slug": "policy-waste-disposal-landfill-policy",
+    "link": "https://www.uttara.ac.bd/policy-waste-disposal-landfill-policy/",
+    "title": {
+      "rendered": "Policy Waste Disposal &#8211; Landfill Policy"
+    },
+    "parent": 0,
+    "menu_order": 41
+  },
+  {
+    "id": 13271,
+    "slug": "research-ethics-and-integrity-policy",
+    "link": "https://www.uttara.ac.bd/research-ethics-and-integrity-policy/",
+    "title": {
+      "rendered": "Research Ethics and Integrity Policy"
+    },
+    "parent": 0,
+    "menu_order": 42
+  },
+  {
+    "id": 13269,
+    "slug": "grievance-and-appeal-policy",
+    "link": "https://www.uttara.ac.bd/grievance-and-appeal-policy/",
+    "title": {
+      "rendered": "Grievance and Appeal Policy"
+    },
+    "parent": 0,
+    "menu_order": 43
+  },
+  {
+    "id": 13267,
+    "slug": "gender-equality-policy",
+    "link": "https://www.uttara.ac.bd/gender-equality-policy/",
+    "title": {
+      "rendered": "Gender Equality Policy"
+    },
+    "parent": 0,
+    "menu_order": 44
+  },
+  {
+    "id": 13264,
+    "slug": "extension-of-waste-and-resource-minimization-policies-to-suppliers",
+    "link": "https://www.uttara.ac.bd/extension-of-waste-and-resource-minimization-policies-to-suppliers/",
+    "title": {
+      "rendered": "Extension of Waste and Resource-Minimization Policies to Suppliers"
+    },
+    "parent": 0,
+    "menu_order": 45
+  },
+  {
+    "id": 13262,
+    "slug": "sustainable-and-ethical-procurement-policy",
+    "link": "https://www.uttara.ac.bd/sustainable-and-ethical-procurement-policy/",
+    "title": {
+      "rendered": "Sustainable and Ethical Procurement Policy"
+    },
+    "parent": 0,
+    "menu_order": 46
+  },
+  {
+    "id": 13260,
+    "slug": "equality-diversity-and-inclusion-edi-policy",
+    "link": "https://www.uttara.ac.bd/equality-diversity-and-inclusion-edi-policy/",
+    "title": {
+      "rendered": "Equality, Diversity, and Inclusion (EDI) Policy"
+    },
+    "parent": 0,
+    "menu_order": 47
+  },
+  {
+    "id": 13219,
+    "slug": "office-of-housing",
+    "link": "https://www.uttara.ac.bd/office-of-housing/",
+    "title": {
+      "rendered": "Office of Housing"
+    },
+    "parent": 0,
+    "menu_order": 58
+  },
+  {
+    "id": 13156,
+    "slug": "sdg-4-policies",
+    "link": "https://www.uttara.ac.bd/sdg-4-policies/",
+    "title": {
+      "rendered": "SDG-4 Policies"
+    },
+    "parent": 0,
+    "menu_order": 59
+  },
+  {
+    "id": 13154,
+    "slug": "sdg-3-policies",
+    "link": "https://www.uttara.ac.bd/sdg-3-policies/",
+    "title": {
+      "rendered": "SDG-3 Policies"
+    },
+    "parent": 0,
+    "menu_order": 60
+  },
+  {
+    "id": 13152,
+    "slug": "sdg-2-policies",
+    "link": "https://www.uttara.ac.bd/sdg-2-policies/",
+    "title": {
+      "rendered": "SDG-2 Policies"
+    },
+    "parent": 0,
+    "menu_order": 61
+  },
+  {
+    "id": 13150,
+    "slug": "sdg-1-policies",
+    "link": "https://www.uttara.ac.bd/sdg-1-policies/",
+    "title": {
+      "rendered": "SDG-1 Policies"
+    },
+    "parent": 0,
+    "menu_order": 62
+  },
+  {
+    "id": 13066,
+    "slug": "student-meal-card-scheme",
+    "link": "https://www.uttara.ac.bd/student-meal-card-scheme/",
+    "title": {
+      "rendered": "Student Meal Card Scheme"
+    },
+    "parent": 0,
+    "menu_order": 63
+  },
+  {
+    "id": 13064,
+    "slug": "smoke-free-campus-policy",
+    "link": "https://www.uttara.ac.bd/smoke-free-campus-policy/",
+    "title": {
+      "rendered": "Smoke-Free Campus Policy"
+    },
+    "parent": 0,
+    "menu_order": 64
+  },
+  {
+    "id": 13062,
+    "slug": "shared-sports-facilities-policy",
+    "link": "https://www.uttara.ac.bd/shared-sports-facilities-policy/",
+    "title": {
+      "rendered": "Shared Sports Facilities Policy"
+    },
+    "parent": 0,
+    "menu_order": 65
+  },
+  {
+    "id": 13060,
+    "slug": "poverty-alleviation-and-student-financial-support-policy",
+    "link": "https://www.uttara.ac.bd/poverty-alleviation-and-student-financial-support-policy/",
+    "title": {
+      "rendered": "Poverty Alleviation and Student Financial Support Policy"
+    },
+    "parent": 0,
+    "menu_order": 66
+  },
+  {
+    "id": 13058,
+    "slug": "policy-for-creating-opportunities-for-local-communities-for-accessing-library-resources",
+    "link": "https://www.uttara.ac.bd/policy-for-creating-opportunities-for-local-communities-for-accessing-library-resources/",
+    "title": {
+      "rendered": "Policy for Creating Opportunities for Local Communities for Accessing Library Resources"
+    },
+    "parent": 0,
+    "menu_order": 67
+  },
+  {
+    "id": 13056,
+    "slug": "policy-for-creating-opportunities-for-local-communities-for-participation-in-events-and-programs",
+    "link": "https://www.uttara.ac.bd/policy-for-creating-opportunities-for-local-communities-for-participation-in-events-and-programs/",
+    "title": {
+      "rendered": "Policy for Creating Opportunities for Local Communities for participation in Events and Programs"
+    },
+    "parent": 0,
+    "menu_order": 68
+  },
+  {
+    "id": 13054,
+    "slug": "non-discriminatory-admission-policy",
+    "link": "https://www.uttara.ac.bd/non-discriminatory-admission-policy/",
+    "title": {
+      "rendered": "Non-Discriminatory Admission Policy"
+    },
+    "parent": 0,
+    "menu_order": 69
+  },
+  {
+    "id": 13052,
+    "slug": "lifelong-learning-access-policy",
+    "link": "https://www.uttara.ac.bd/lifelong-learning-access-policy/",
+    "title": {
+      "rendered": "Lifelong learning access policy"
+    },
+    "parent": 0,
+    "menu_order": 70
+  },
+  {
+    "id": 13050,
+    "slug": "admission-policy-for-students-with-disability-of-uu",
+    "link": "https://www.uttara.ac.bd/admission-policy-for-students-with-disability-of-uu/",
+    "title": {
+      "rendered": "Admission Policy for Students with Disability of UU"
+    },
+    "parent": 0,
+    "menu_order": 71
+  },
+  {
+    "id": 13048,
+    "slug": "emergency-meal-fund-policy",
+    "link": "https://www.uttara.ac.bd/emergency-meal-fund-policy/",
+    "title": {
+      "rendered": "Emergency Meal Fund Policy"
+    },
+    "parent": 0,
+    "menu_order": 72
+  },
+  {
+    "id": 13045,
+    "slug": "office-of-the-board-of-trustees",
+    "link": "https://www.uttara.ac.bd/office-of-the-board-of-trustees/",
+    "title": {
+      "rendered": "Office of the Board of Trustees"
+    },
+    "parent": 0,
+    "menu_order": 73
+  },
+  {
+    "id": 12968,
+    "slug": "mental-health-unit",
+    "link": "https://www.uttara.ac.bd/mental-health-unit/",
+    "title": {
+      "rendered": "Mental Health Unit"
+    },
+    "parent": 0,
+    "menu_order": 74
+  },
+  {
+    "id": 12713,
+    "slug": "center-for-bioinformatics-and-artificial-intelligence-cbiai",
+    "link": "https://www.uttara.ac.bd/center-for-bioinformatics-and-artificial-intelligence-cbiai/",
+    "title": {
+      "rendered": "Center for Bioinformatics and Artificial Intelligence (CBIAI)"
+    },
+    "parent": 0,
+    "menu_order": 75
+  },
+  {
+    "id": 12643,
+    "slug": "corporate-linkages",
+    "link": "https://www.uttara.ac.bd/corporate-linkages/",
+    "title": {
+      "rendered": "Corporate Linkages"
+    },
+    "parent": 0,
+    "menu_order": 76
+  },
+  {
+    "id": 11854,
+    "slug": "school-of-business-synergy",
+    "link": "https://www.uttara.ac.bd/school-of-business-synergy/",
+    "title": {
+      "rendered": "School of Business : SYNERGY"
+    },
+    "parent": 0,
+    "menu_order": 77
+  },
+  {
+    "id": 11766,
+    "slug": "uttara-universitys-achievement-in-the-ui-greenmetric-world-university-rankings-2025",
+    "link": "https://www.uttara.ac.bd/uttara-universitys-achievement-in-the-ui-greenmetric-world-university-rankings-2025/",
+    "title": {
+      "rendered": "Uttara University’s Achievement in the UI GreenMetric World University Rankings 2025"
+    },
+    "parent": 0,
+    "menu_order": 78
+  },
+  {
+    "id": 11568,
+    "slug": "convocations-information",
+    "link": "https://www.uttara.ac.bd/convocations-information/",
+    "title": {
+      "rendered": "Convocations Information"
+    },
+    "parent": 0,
+    "menu_order": 79
+  },
+  {
+    "id": 11554,
+    "slug": "dumy",
+    "link": "https://www.uttara.ac.bd/dumy/",
+    "title": {
+      "rendered": "dumy"
+    },
+    "parent": 0,
+    "menu_order": 80
+  },
+  {
+    "id": 11538,
+    "slug": "uttara-universitys-success-in-times-higher-education-the-world-university-rankings",
+    "link": "https://www.uttara.ac.bd/uttara-universitys-success-in-times-higher-education-the-world-university-rankings/",
+    "title": {
+      "rendered": "Uttara University’s Success in Times Higher Education (THE) World University Rankings"
+    },
+    "parent": 0,
+    "menu_order": 81
+  },
+  {
+    "id": 11500,
+    "slug": "uttara-university-shines-in-the-qs-asia-university-rankings-2025",
+    "link": "https://www.uttara.ac.bd/uttara-university-shines-in-the-qs-asia-university-rankings-2025/",
+    "title": {
+      "rendered": "Uttara University Shines in the QS Asia University Rankings 2025"
+    },
+    "parent": 0,
+    "menu_order": 82
+  },
+  {
+    "id": 11414,
+    "slug": "research-program",
+    "link": "https://www.uttara.ac.bd/department-of-textile-engineering/research-program/",
+    "title": {
+      "rendered": "Department of Textile Engineering Research Program"
+    },
+    "parent": 121,
+    "menu_order": 202
+  },
+  {
+    "id": 11234,
+    "slug": "academic-research-and-international-partnerships",
+    "link": "https://www.uttara.ac.bd/academic-research-and-international-partnerships/",
+    "title": {
+      "rendered": "Academic, Research and International Partnerships"
+    },
+    "parent": 0,
+    "menu_order": 83
+  },
+  {
+    "id": 11155,
+    "slug": "uttara-universitys-success-in-the-rur-rankings-2025",
+    "link": "https://www.uttara.ac.bd/uttara-universitys-success-in-the-rur-rankings-2025/",
+    "title": {
+      "rendered": "Uttara University’s Success in the RUR Rankings 2025"
+    },
+    "parent": 0,
+    "menu_order": 84
+  },
+  {
+    "id": 10930,
+    "slug": "sdg-17-partnership-for-the-goals",
+    "link": "https://www.uttara.ac.bd/sdg-17-partnership-for-the-goals/",
+    "title": {
+      "rendered": "SDG 17: Partnership for the Goals"
+    },
+    "parent": 0,
+    "menu_order": 85
+  },
+  {
+    "id": 10928,
+    "slug": "sdg-16-peace-justice-and-strong-institutions",
+    "link": "https://www.uttara.ac.bd/sdg-16-peace-justice-and-strong-institutions/",
+    "title": {
+      "rendered": "SDG 16: Peace, Justice and Strong Institutions"
+    },
+    "parent": 0,
+    "menu_order": 86
+  },
+  {
+    "id": 10926,
+    "slug": "sdg-15-life-on-land",
+    "link": "https://www.uttara.ac.bd/sdg-15-life-on-land/",
+    "title": {
+      "rendered": "SDG 15: Life on Land"
+    },
+    "parent": 0,
+    "menu_order": 87
+  },
+  {
+    "id": 10924,
+    "slug": "sdg-14-life-below-water",
+    "link": "https://www.uttara.ac.bd/sdg-14-life-below-water/",
+    "title": {
+      "rendered": "SDG 14: Life Below Water"
+    },
+    "parent": 0,
+    "menu_order": 88
+  },
+  {
+    "id": 10922,
+    "slug": "sdg-13-climate-action",
+    "link": "https://www.uttara.ac.bd/sdg-13-climate-action/",
+    "title": {
+      "rendered": "SDG 13: Climate Action"
+    },
+    "parent": 0,
+    "menu_order": 89
+  },
+  {
+    "id": 10920,
+    "slug": "sdg-12-responsible-consumption-and-production",
+    "link": "https://www.uttara.ac.bd/sdg-12-responsible-consumption-and-production/",
+    "title": {
+      "rendered": "SDG 12: Responsible Consumption and Production"
+    },
+    "parent": 0,
+    "menu_order": 90
+  },
+  {
+    "id": 10918,
+    "slug": "sdg-11-sustainable-cities-and-communities",
+    "link": "https://www.uttara.ac.bd/sdg-11-sustainable-cities-and-communities/",
+    "title": {
+      "rendered": "SDG 11: Sustainable Cities and Communities"
+    },
+    "parent": 0,
+    "menu_order": 91
+  },
+  {
+    "id": 10916,
+    "slug": "sdg-10-reduced-inequalities",
+    "link": "https://www.uttara.ac.bd/sdg-10-reduced-inequalities/",
+    "title": {
+      "rendered": "SDG 10: Reduced Inequalities"
+    },
+    "parent": 0,
+    "menu_order": 92
+  },
+  {
+    "id": 10914,
+    "slug": "sdg-9-industry-innovation-and-infrastructure",
+    "link": "https://www.uttara.ac.bd/sdg-9-industry-innovation-and-infrastructure/",
+    "title": {
+      "rendered": "SDG 9: Industry, Innovation and Infrastructure"
+    },
+    "parent": 0,
+    "menu_order": 93
+  },
+  {
+    "id": 10912,
+    "slug": "sdg-8-decent-work-and-economic-growth",
+    "link": "https://www.uttara.ac.bd/sdg-8-decent-work-and-economic-growth/",
+    "title": {
+      "rendered": "SDG 8: Decent Work and Economic Growth"
+    },
+    "parent": 0,
+    "menu_order": 94
+  },
+  {
+    "id": 10910,
+    "slug": "sdg-7-affordable-and-clean-energy",
+    "link": "https://www.uttara.ac.bd/sdg-7-affordable-and-clean-energy/",
+    "title": {
+      "rendered": "SDG 7: Affordable and Clean Energy"
+    },
+    "parent": 0,
+    "menu_order": 95
+  },
+  {
+    "id": 10908,
+    "slug": "sdg-6-clean-water-and-sanitation",
+    "link": "https://www.uttara.ac.bd/sdg-6-clean-water-and-sanitation/",
+    "title": {
+      "rendered": "SDG 6: Clean Water and Sanitation"
+    },
+    "parent": 0,
+    "menu_order": 96
+  },
+  {
+    "id": 10906,
+    "slug": "sdg-5-gender-equality",
+    "link": "https://www.uttara.ac.bd/sdg-5-gender-equality/",
+    "title": {
+      "rendered": "SDG 5: Gender Equality"
+    },
+    "parent": 0,
+    "menu_order": 97
+  },
+  {
+    "id": 10904,
+    "slug": "sdg-4-quality-education",
+    "link": "https://www.uttara.ac.bd/sdg-4-quality-education/",
+    "title": {
+      "rendered": "SDG 4: Quality Education"
+    },
+    "parent": 0,
+    "menu_order": 98
+  },
+  {
+    "id": 10902,
+    "slug": "sdg-3-good-health-and-well-being",
+    "link": "https://www.uttara.ac.bd/sdg-3-good-health-and-well-being/",
+    "title": {
+      "rendered": "SDG 3: Good Health and Well-Being"
+    },
+    "parent": 0,
+    "menu_order": 99
+  },
+  {
+    "id": 10900,
+    "slug": "sdg-2-zero-hunger",
+    "link": "https://www.uttara.ac.bd/sdg-2-zero-hunger/",
+    "title": {
+      "rendered": "SDG 2: Zero Hunger"
+    },
+    "parent": 0,
+    "menu_order": 100
+  },
+  {
+    "id": 10898,
+    "slug": "sdg-1-no-proverty",
+    "link": "https://www.uttara.ac.bd/sdg-1-no-proverty/",
+    "title": {
+      "rendered": "SDG 1: No Proverty"
+    },
+    "parent": 0,
+    "menu_order": 101
+  },
+  {
+    "id": 10893,
+    "slug": "uu-sustainability",
+    "link": "https://www.uttara.ac.bd/uu-sustainability/",
+    "title": {
+      "rendered": "Sustainability"
+    },
+    "parent": 0,
+    "menu_order": 102
+  },
+  {
+    "id": 10578,
+    "slug": "uttara-universitys-success-in-the-wuri-rankings",
+    "link": "https://www.uttara.ac.bd/uttara-universitys-success-in-the-wuri-rankings/",
+    "title": {
+      "rendered": "Uttara University’s Success in the WURI Rankings"
+    },
+    "parent": 0,
+    "menu_order": 103
+  },
+  {
+    "id": 10573,
+    "slug": "credit-transfer",
+    "link": "https://www.uttara.ac.bd/credit-transfer/",
+    "title": {
+      "rendered": "Credit Transfer"
+    },
+    "parent": 0,
+    "menu_order": 104
+  },
+  {
+    "id": 10088,
+    "slug": "office-of-the-controller-of-examinations",
+    "link": "https://www.uttara.ac.bd/office-of-the-controller-of-examinations/",
+    "title": {
+      "rendered": "Office of the Controller of Examinations"
+    },
+    "parent": 0,
+    "menu_order": 242
+  },
+  {
+    "id": 9979,
+    "slug": "newsletter",
+    "link": "https://www.uttara.ac.bd/newsletter/",
+    "title": {
+      "rendered": "Newsletter"
+    },
+    "parent": 0,
+    "menu_order": 227
+  },
+  {
+    "id": 9725,
+    "slug": "5th-convocation-speeches",
+    "link": "https://www.uttara.ac.bd/5th-convocation-speeches/",
+    "title": {
+      "rendered": "5th convocation speeches"
+    },
+    "parent": 0,
+    "menu_order": 138
+  },
+  {
+    "id": 9723,
+    "slug": "5th-convocation-program-index",
+    "link": "https://www.uttara.ac.bd/5th-convocation-program-index/",
+    "title": {
+      "rendered": "5th convocation program index"
+    },
+    "parent": 0,
+    "menu_order": 136
+  },
+  {
+    "id": 9721,
+    "slug": "5th-convocation",
+    "link": "https://www.uttara.ac.bd/5th-convocation/",
+    "title": {
+      "rendered": "5th Convocation"
+    },
+    "parent": 0,
+    "menu_order": 132
+  },
+  {
+    "id": 9479,
+    "slug": "1st-convocation-souvenir",
+    "link": "https://www.uttara.ac.bd/1st-convocation-souvenir/",
+    "title": {
+      "rendered": "1st convocation souvenir"
+    },
+    "parent": 0,
+    "menu_order": 110
+  },
+  {
+    "id": 9477,
+    "slug": "2nd-convocation-souvenir",
+    "link": "https://www.uttara.ac.bd/2nd-convocation-souvenir/",
+    "title": {
+      "rendered": "2nd convocation souvenir"
+    },
+    "parent": 0,
+    "menu_order": 117
+  },
+  {
+    "id": 9475,
+    "slug": "3rd-convocation-awardee",
+    "link": "https://www.uttara.ac.bd/3rd-convocation-awardee/",
+    "title": {
+      "rendered": "3rd Convocation Awardee"
+    },
+    "parent": 0,
+    "menu_order": 120
+  },
+  {
+    "id": 9473,
+    "slug": "3rd-convocation-invitation-card",
+    "link": "https://www.uttara.ac.bd/3rd-convocation-invitation-card/",
+    "title": {
+      "rendered": "3rd convocation invitation card"
+    },
+    "parent": 0,
+    "menu_order": 122
+  },
+  {
+    "id": 9471,
+    "slug": "3rd-convocation-committee",
+    "link": "https://www.uttara.ac.bd/3rd-convocation-committee/",
+    "title": {
+      "rendered": "3rd convocation committee"
+    },
+    "parent": 0,
+    "menu_order": 121
+  },
+  {
+    "id": 9469,
+    "slug": "3rd-convocation-souvenir",
+    "link": "https://www.uttara.ac.bd/3rd-convocation-souvenir/",
+    "title": {
+      "rendered": "3rd convocation souvenir"
+    },
+    "parent": 0,
+    "menu_order": 124
+  },
+  {
+    "id": 9467,
+    "slug": "3rd-convocation-speeches",
+    "link": "https://www.uttara.ac.bd/3rd-convocation-speeches/",
+    "title": {
+      "rendered": "3rd convocation speeches"
+    },
+    "parent": 0,
+    "menu_order": 125
+  },
+  {
+    "id": 9465,
+    "slug": "3rd-convocation-program-index",
+    "link": "https://www.uttara.ac.bd/3rd-convocation-program-index/",
+    "title": {
+      "rendered": "3rd convocation program index"
+    },
+    "parent": 0,
+    "menu_order": 123
+  },
+  {
+    "id": 9463,
+    "slug": "3rd-convocation",
+    "link": "https://www.uttara.ac.bd/3rd-convocation/",
+    "title": {
+      "rendered": "3rd Convocation"
+    },
+    "parent": 0,
+    "menu_order": 119
+  },
+  {
+    "id": 9461,
+    "slug": "2nd-convocation-awardee",
+    "link": "https://www.uttara.ac.bd/2nd-convocation-awardee/",
+    "title": {
+      "rendered": "2nd convocation awardee"
+    },
+    "parent": 0,
+    "menu_order": 113
+  },
+  {
+    "id": 9459,
+    "slug": "2nd-convocation-invitation-card",
+    "link": "https://www.uttara.ac.bd/2nd-convocation-invitation-card/",
+    "title": {
+      "rendered": "2nd convocation invitation card"
+    },
+    "parent": 0,
+    "menu_order": 115
+  },
+  {
+    "id": 9457,
+    "slug": "2nd-convocation-committee",
+    "link": "https://www.uttara.ac.bd/2nd-convocation-committee/",
+    "title": {
+      "rendered": "2nd convocation committee"
+    },
+    "parent": 0,
+    "menu_order": 114
+  },
+  {
+    "id": 9455,
+    "slug": "2nd-convocation-speeches",
+    "link": "https://www.uttara.ac.bd/2nd-convocation-speeches/",
+    "title": {
+      "rendered": "2nd convocation speeches"
+    },
+    "parent": 0,
+    "menu_order": 118
+  },
+  {
+    "id": 9453,
+    "slug": "2nd-convocation",
+    "link": "https://www.uttara.ac.bd/2nd-convocation/",
+    "title": {
+      "rendered": "2nd Convocation"
+    },
+    "parent": 0,
+    "menu_order": 112
+  },
+  {
+    "id": 9451,
+    "slug": "2nd-convocation-program-index",
+    "link": "https://www.uttara.ac.bd/2nd-convocation-program-index/",
+    "title": {
+      "rendered": "2nd convocation program index"
+    },
+    "parent": 0,
+    "menu_order": 116
+  },
+  {
+    "id": 9449,
+    "slug": "1st-convocation-program-index",
+    "link": "https://www.uttara.ac.bd/1st-convocation-program-index/",
+    "title": {
+      "rendered": "1st convocation program-index"
+    },
+    "parent": 0,
+    "menu_order": 109
+  },
+  {
+    "id": 9447,
+    "slug": "1st-convocation-awardee",
+    "link": "https://www.uttara.ac.bd/1st-convocation-awardee/",
+    "title": {
+      "rendered": "1st convocation awardee"
+    },
+    "parent": 0,
+    "menu_order": 106
+  },
+  {
+    "id": 9445,
+    "slug": "1st-convocation-invitation-card",
+    "link": "https://www.uttara.ac.bd/1st-convocation-invitation-card/",
+    "title": {
+      "rendered": "1st convocation invitation card"
+    },
+    "parent": 0,
+    "menu_order": 108
+  },
+  {
+    "id": 9443,
+    "slug": "1st-convocation-committee",
+    "link": "https://www.uttara.ac.bd/1st-convocation-committee/",
+    "title": {
+      "rendered": "1st convocation committee"
+    },
+    "parent": 0,
+    "menu_order": 107
+  },
+  {
+    "id": 9441,
+    "slug": "1st-convocation-speeches",
+    "link": "https://www.uttara.ac.bd/1st-convocation-speeches/",
+    "title": {
+      "rendered": "1st convocation speeches"
+    },
+    "parent": 0,
+    "menu_order": 111
+  },
+  {
+    "id": 9439,
+    "slug": "1st-convocation",
+    "link": "https://www.uttara.ac.bd/1st-convocation/",
+    "title": {
+      "rendered": "1st Convocation"
+    },
+    "parent": 0,
+    "menu_order": 105
+  },
+  {
+    "id": 9720,
+    "slug": "9th-convocation-program-index",
+    "link": "https://www.uttara.ac.bd/9th-convocation-program-index/",
+    "title": {
+      "rendered": "9th Convocation Program Index"
+    },
+    "parent": 0,
+    "menu_order": 164
+  },
+  {
+    "id": 9743,
+    "slug": "9th-convocation-speeches",
+    "link": "https://www.uttara.ac.bd/9th-convocation-speeches/",
+    "title": {
+      "rendered": "9th Convocation Speeches"
+    },
+    "parent": 0,
+    "menu_order": 165
+  },
+  {
+    "id": 9742,
+    "slug": "8th-convocation-speeches",
+    "link": "https://www.uttara.ac.bd/8th-convocation-speeches/",
+    "title": {
+      "rendered": "8th Convocation Speeches"
+    },
+    "parent": 0,
+    "menu_order": 159
+  },
+  {
+    "id": 9741,
+    "slug": "6th-convocation-speeches",
+    "link": "https://www.uttara.ac.bd/6th-convocation-speeches/",
+    "title": {
+      "rendered": "6th Convocation Speeches"
+    },
+    "parent": 0,
+    "menu_order": 145
+  },
+  {
+    "id": 9501,
+    "slug": "5th-convocation-souvenir",
+    "link": "https://www.uttara.ac.bd/5th-convocation-souvenir/",
+    "title": {
+      "rendered": "5th Convocation Souvenir"
+    },
+    "parent": 0,
+    "menu_order": 137
+  },
+  {
+    "id": 9496,
+    "slug": "5th-convocation-invitation-card",
+    "link": "https://www.uttara.ac.bd/5th-convocation-invitation-card/",
+    "title": {
+      "rendered": "5th Convocation Invitation Card"
+    },
+    "parent": 0,
+    "menu_order": 135
+  },
+  {
+    "id": 9735,
+    "slug": "5th-convocation-committee",
+    "link": "https://www.uttara.ac.bd/5th-convocation-committee/",
+    "title": {
+      "rendered": "5th Convocation Committee"
+    },
+    "parent": 0,
+    "menu_order": 134
+  },
+  {
+    "id": 9734,
+    "slug": "5th-convocation-awardee",
+    "link": "https://www.uttara.ac.bd/5th-convocation-awardee/",
+    "title": {
+      "rendered": "5th convocation awardee"
+    },
+    "parent": 0,
+    "menu_order": 133
+  },
+  {
+    "id": 9399,
+    "slug": "7th-convocation-speeches",
+    "link": "https://www.uttara.ac.bd/7th-convocation-speeches/",
+    "title": {
+      "rendered": "7th Convocation Speeches"
+    },
+    "parent": 0,
+    "menu_order": 152
+  },
+  {
+    "id": 9380,
+    "slug": "7th-convocation-souvenir",
+    "link": "https://www.uttara.ac.bd/7th-convocation-souvenir/",
+    "title": {
+      "rendered": "7th Convocation Souvenir"
+    },
+    "parent": 0,
+    "menu_order": 151
+  },
+  {
+    "id": 9378,
+    "slug": "7th-convocation-awardee",
+    "link": "https://www.uttara.ac.bd/7th-convocation-awardee/",
+    "title": {
+      "rendered": "7th convocation awardee"
+    },
+    "parent": 0,
+    "menu_order": 147
+  },
+  {
+    "id": 9376,
+    "slug": "7th-convocation-invitation-card",
+    "link": "https://www.uttara.ac.bd/7th-convocation-invitation-card/",
+    "title": {
+      "rendered": "7th Convocation Invitation Card"
+    },
+    "parent": 0,
+    "menu_order": 149
+  },
+  {
+    "id": 9374,
+    "slug": "7th-convocation-program-index",
+    "link": "https://www.uttara.ac.bd/7th-convocation-program-index/",
+    "title": {
+      "rendered": "7th Convocation Program Index"
+    },
+    "parent": 0,
+    "menu_order": 150
+  },
+  {
+    "id": 9372,
+    "slug": "7th-convocation-committee",
+    "link": "https://www.uttara.ac.bd/7th-convocation-committee/",
+    "title": {
+      "rendered": "7th Convocation Committee"
+    },
+    "parent": 0,
+    "menu_order": 148
+  },
+  {
+    "id": 9370,
+    "slug": "7th-convocation",
+    "link": "https://www.uttara.ac.bd/7th-convocation/",
+    "title": {
+      "rendered": "7th Convocation"
+    },
+    "parent": 0,
+    "menu_order": 146
+  },
+  {
+    "id": 9302,
+    "slug": "6th-convocation-program-index",
+    "link": "https://www.uttara.ac.bd/6th-convocation-program-index/",
+    "title": {
+      "rendered": "6th Convocation Program Index"
+    },
+    "parent": 0,
+    "menu_order": 143
+  },
+  {
+    "id": 9299,
+    "slug": "6th-convocation-awardee",
+    "link": "https://www.uttara.ac.bd/6th-convocation-awardee/",
+    "title": {
+      "rendered": "6th convocation awardee"
+    },
+    "parent": 0,
+    "menu_order": 140
+  },
+  {
+    "id": 9297,
+    "slug": "6th-convocation-committee",
+    "link": "https://www.uttara.ac.bd/6th-convocation-committee/",
+    "title": {
+      "rendered": "6th Convocation Committee"
+    },
+    "parent": 0,
+    "menu_order": 141
+  },
+  {
+    "id": 9295,
+    "slug": "6th-convocation-invitation-card",
+    "link": "https://www.uttara.ac.bd/6th-convocation-invitation-card/",
+    "title": {
+      "rendered": "6th Convocation Invitation Card"
+    },
+    "parent": 0,
+    "menu_order": 142
+  },
+  {
+    "id": 9293,
+    "slug": "6th-convocation-souvenir",
+    "link": "https://www.uttara.ac.bd/6th-convocation-souvenir/",
+    "title": {
+      "rendered": "6th Convocation Souvenir"
+    },
+    "parent": 0,
+    "menu_order": 144
+  },
+  {
+    "id": 9291,
+    "slug": "6th-convocation",
+    "link": "https://www.uttara.ac.bd/6th-convocation/",
+    "title": {
+      "rendered": "6th Convocation"
+    },
+    "parent": 0,
+    "menu_order": 139
+  },
+  {
+    "id": 9209,
+    "slug": "8th-convocation",
+    "link": "https://www.uttara.ac.bd/8th-convocation/",
+    "title": {
+      "rendered": "8th Convocation"
+    },
+    "parent": 0,
+    "menu_order": 153
+  },
+  {
+    "id": 9207,
+    "slug": "8th-convocation-souvenir",
+    "link": "https://www.uttara.ac.bd/8th-convocation-souvenir/",
+    "title": {
+      "rendered": "8th Convocation Souvenir"
+    },
+    "parent": 0,
+    "menu_order": 158
+  },
+  {
+    "id": 9204,
+    "slug": "8th-convocation-invitation-card",
+    "link": "https://www.uttara.ac.bd/8th-convocation-invitation-card/",
+    "title": {
+      "rendered": "8th Convocation Invitation Card"
+    },
+    "parent": 0,
+    "menu_order": 156
+  },
+  {
+    "id": 9201,
+    "slug": "8th-convocation-committee",
+    "link": "https://www.uttara.ac.bd/8th-convocation-committee/",
+    "title": {
+      "rendered": "8th Convocation Committee"
+    },
+    "parent": 0,
+    "menu_order": 155
+  },
+  {
+    "id": 9199,
+    "slug": "8th-convocation-awardee",
+    "link": "https://www.uttara.ac.bd/8th-convocation-awardee/",
+    "title": {
+      "rendered": "8th convocation awardee"
+    },
+    "parent": 0,
+    "menu_order": 154
+  },
+  {
+    "id": 9197,
+    "slug": "8th-convocation-program-index",
+    "link": "https://www.uttara.ac.bd/8th-convocation-program-index/",
+    "title": {
+      "rendered": "8th Convocation Program Index"
+    },
+    "parent": 0,
+    "menu_order": 157
+  },
+  {
+    "id": 9732,
+    "slug": "9th-convocation-invitation-card",
+    "link": "https://www.uttara.ac.bd/9th-convocation-invitation-card/",
+    "title": {
+      "rendered": "9th Convocation Invitation Card"
+    },
+    "parent": 0,
+    "menu_order": 163
+  },
+  {
+    "id": 9731,
+    "slug": "9th-souvenir",
+    "link": "https://www.uttara.ac.bd/9th-souvenir/",
+    "title": {
+      "rendered": "9th Souvenir"
+    },
+    "parent": 0,
+    "menu_order": 166
+  },
+  {
+    "id": 9730,
+    "slug": "9th-convocation-committee",
+    "link": "https://www.uttara.ac.bd/9th-convocation-committee/",
+    "title": {
+      "rendered": "9th Convocation Committee"
+    },
+    "parent": 0,
+    "menu_order": 162
+  },
+  {
+    "id": 9729,
+    "slug": "9th-convocation-awardee",
+    "link": "https://www.uttara.ac.bd/9th-convocation-awardee/",
+    "title": {
+      "rendered": "9th convocation awardee"
+    },
+    "parent": 0,
+    "menu_order": 161
+  },
+  {
+    "id": 9728,
+    "slug": "9th-convocation",
+    "link": "https://www.uttara.ac.bd/9th-convocation/",
+    "title": {
+      "rendered": "9th Convocation"
+    },
+    "parent": 0,
+    "menu_order": 160
+  },
+  {
+    "id": 8920,
+    "slug": "office-of-international-affairs",
+    "link": "https://www.uttara.ac.bd/office-of-international-affairs/",
+    "title": {
+      "rendered": "Office of International Affairs"
+    },
+    "parent": 0,
+    "menu_order": 236
+  },
+  {
+    "id": 8892,
+    "slug": "apostille",
+    "link": "https://www.uttara.ac.bd/apostille/",
+    "title": {
+      "rendered": "Apostille"
+    },
+    "parent": 0,
+    "menu_order": 179
+  },
+  {
+    "id": 8764,
+    "slug": "office-of-internal-audit",
+    "link": "https://www.uttara.ac.bd/office-of-internal-audit/",
+    "title": {
+      "rendered": "Office of Internal Audit"
+    },
+    "parent": 0,
+    "menu_order": 235
+  },
+  {
+    "id": 8609,
+    "slug": "privacy-policy-2",
+    "link": "https://www.uttara.ac.bd/privacy-policy-2/",
+    "title": {
+      "rendered": "Privacy Policy"
+    },
+    "parent": 0,
+    "menu_order": 252
+  },
+  {
+    "id": 8443,
+    "slug": "faculty-hr-office",
+    "link": "https://www.uttara.ac.bd/faculty-hr-office/",
+    "title": {
+      "rendered": "Faculty &amp; HR Office"
+    },
+    "parent": 0,
+    "menu_order": 208
+  },
+  {
+    "id": 8388,
+    "slug": "m-azizur-rahman-inclusive-scholarship-scheme",
+    "link": "https://www.uttara.ac.bd/m-azizur-rahman-inclusive-scholarship-scheme/",
+    "title": {
+      "rendered": "M Azizur Rahman Inclusive Scholarship Scheme"
+    },
+    "parent": 0,
+    "menu_order": 224
+  },
+  {
+    "id": 7957,
+    "slug": "alumni-announcements",
+    "link": "https://www.uttara.ac.bd/alumni-announcements/",
+    "title": {
+      "rendered": "Alumni Announcements"
+    },
+    "parent": 0,
+    "menu_order": 178
+  },
+  {
+    "id": 7953,
+    "slug": "get-involved",
+    "link": "https://www.uttara.ac.bd/get-involved/",
+    "title": {
+      "rendered": "Get Involved"
+    },
+    "parent": 0,
+    "menu_order": 214
+  },
+  {
+    "id": 7928,
+    "slug": "scholarship-policy",
+    "link": "https://www.uttara.ac.bd/scholarship-policy/",
+    "title": {
+      "rendered": "Spring 2027 Scholarship Policy"
+    },
+    "parent": 0,
+    "menu_order": 210
+  },
+  {
+    "id": 7834,
+    "slug": "4th-convocation-awardee",
+    "link": "https://www.uttara.ac.bd/4th-convocation-awardee/",
+    "title": {
+      "rendered": "4th convocation awardee"
+    },
+    "parent": 0,
+    "menu_order": 127
+  },
+  {
+    "id": 7781,
+    "slug": "4th-convocation-invitation-card",
+    "link": "https://www.uttara.ac.bd/4th-convocation-invitation-card/",
+    "title": {
+      "rendered": "4th Convocation Invitation Card"
+    },
+    "parent": 0,
+    "menu_order": 129
+  },
+  {
+    "id": 7759,
+    "slug": "student-support-loan-2",
+    "link": "https://www.uttara.ac.bd/student-support-loan-2/",
+    "title": {
+      "rendered": "Student Support Loan"
+    },
+    "parent": 0,
+    "menu_order": 263
+  },
+  {
+    "id": 7740,
+    "slug": "4th-convocation-committee",
+    "link": "https://www.uttara.ac.bd/4th-convocation-committee/",
+    "title": {
+      "rendered": "4th Convocation Committee"
+    },
+    "parent": 0,
+    "menu_order": 128
+  },
+  {
+    "id": 7681,
+    "slug": "4th-convocation-speeches",
+    "link": "https://www.uttara.ac.bd/4th-convocation-speeches/",
+    "title": {
+      "rendered": "4th Convocation Speeches"
+    },
+    "parent": 0,
+    "menu_order": 130
+  },
+  {
+    "id": 7678,
+    "slug": "4th-convocation-program-index",
+    "link": "https://www.uttara.ac.bd/4th-convocation-program-index/",
+    "title": {
+      "rendered": "4th Convocation Program Index"
+    },
+    "parent": 0,
+    "menu_order": 213
+  },
+  {
+    "id": 7674,
+    "slug": "4th-souvenir",
+    "link": "https://www.uttara.ac.bd/4th-souvenir/",
+    "title": {
+      "rendered": "4th Souvenir"
+    },
+    "parent": 0,
+    "menu_order": 131
+  },
+  {
+    "id": 7642,
+    "slug": "all-forms",
+    "link": "https://www.uttara.ac.bd/all-forms/",
+    "title": {
+      "rendered": "All Forms"
+    },
+    "parent": 0,
+    "menu_order": 177
+  },
+  {
+    "id": 7618,
+    "slug": "4th-convocation",
+    "link": "https://www.uttara.ac.bd/4th-convocation/",
+    "title": {
+      "rendered": "4th Convocation"
+    },
+    "parent": 0,
+    "menu_order": 126
+  },
+  {
+    "id": 7613,
+    "slug": "institutional-ranking-cell",
+    "link": "https://www.uttara.ac.bd/institutional-ranking-cell/",
+    "title": {
+      "rendered": "Institutional Ranking Cell"
+    },
+    "parent": 0,
+    "menu_order": 219
+  },
+  {
+    "id": 7511,
+    "slug": "office-of-brand-communication",
+    "link": "https://www.uttara.ac.bd/office-of-brand-communication/",
+    "title": {
+      "rendered": "Office of Brand &amp; Communication"
+    },
+    "parent": 0,
+    "menu_order": 230
+  },
+  {
+    "id": 7503,
+    "slug": "office-of-transport",
+    "link": "https://www.uttara.ac.bd/office-of-transport/",
+    "title": {
+      "rendered": "Office of Transport"
+    },
+    "parent": 0,
+    "menu_order": 250
+  },
+  {
+    "id": 7498,
+    "slug": "office-of-internal-affairs",
+    "link": "https://www.uttara.ac.bd/office-of-internal-affairs/",
+    "title": {
+      "rendered": "Office of Internal Affairs"
+    },
+    "parent": 0,
+    "menu_order": 234
+  },
+  {
+    "id": 7491,
+    "slug": "office-of-the-project-director",
+    "link": "https://www.uttara.ac.bd/office-of-the-project-director/",
+    "title": {
+      "rendered": "Office of the Project Director"
+    },
+    "parent": 0,
+    "menu_order": 246
+  },
+  {
+    "id": 7486,
+    "slug": "office-of-logistics-procurement",
+    "link": "https://www.uttara.ac.bd/office-of-logistics-procurement/",
+    "title": {
+      "rendered": "Office of Logistics &amp; Procurement"
+    },
+    "parent": 0,
+    "menu_order": 238
+  },
+  {
+    "id": 7481,
+    "slug": "medical-emergency-center",
+    "link": "https://www.uttara.ac.bd/medical-emergency-center/",
+    "title": {
+      "rendered": "Medical &amp; Emergency Center"
+    },
+    "parent": 0,
+    "menu_order": 225
+  },
+  {
+    "id": 7478,
+    "slug": "office-of-external-affairs",
+    "link": "https://www.uttara.ac.bd/office-of-external-affairs/",
+    "title": {
+      "rendered": "Office of External Affairs"
+    },
+    "parent": 0,
+    "menu_order": 232
+  },
+  {
+    "id": 7476,
+    "slug": "office-of-compliance-legal-affairs",
+    "link": "https://www.uttara.ac.bd/office-of-compliance-legal-affairs/",
+    "title": {
+      "rendered": "Office of Compliance &amp; Legal Affairs"
+    },
+    "parent": 0,
+    "menu_order": 231
+  },
+  {
+    "id": 7468,
+    "slug": "office-of-student-services-counselling",
+    "link": "https://www.uttara.ac.bd/office-of-student-services-counselling/",
+    "title": {
+      "rendered": "Office of Student Services &amp; Counselling"
+    },
+    "parent": 0,
+    "menu_order": 240
+  },
+  {
+    "id": 7465,
+    "slug": "office-of-public-relations",
+    "link": "https://www.uttara.ac.bd/office-of-public-relations/",
+    "title": {
+      "rendered": "Office of Public Relations"
+    },
+    "parent": 0,
+    "menu_order": 239
+  },
+  {
+    "id": 7235,
+    "slug": "office-of-admission-staff-directory",
+    "link": "https://www.uttara.ac.bd/office-of-admission-staff-directory/",
+    "title": {
+      "rendered": "Office of Admission Staff-Directory"
+    },
+    "parent": 0,
+    "menu_order": 229
+  },
+  {
+    "id": 7232,
+    "slug": "uttara-university-accreditations-memberships-and-ranking",
+    "link": "https://www.uttara.ac.bd/uttara-university-accreditations-memberships-and-ranking/",
+    "title": {
+      "rendered": "Accreditations, Memberships and Ranking"
+    },
+    "parent": 0,
+    "menu_order": 169
+  },
+  {
+    "id": 7230,
+    "slug": "professional-programs",
+    "link": "https://www.uttara.ac.bd/professional-programs/",
+    "title": {
+      "rendered": "Professional Programs"
+    },
+    "parent": 0,
+    "menu_order": 253
+  },
+  {
+    "id": 7228,
+    "slug": "graduate-programs",
+    "link": "https://www.uttara.ac.bd/graduate-programs/",
+    "title": {
+      "rendered": "Graduate Programs"
+    },
+    "parent": 0,
+    "menu_order": 216
+  },
+  {
+    "id": 7226,
+    "slug": "undergraduate-programs",
+    "link": "https://www.uttara.ac.bd/undergraduate-programs/",
+    "title": {
+      "rendered": "Undergraduate Programs"
+    },
+    "parent": 0,
+    "menu_order": 265
+  },
+  {
+    "id": 7223,
+    "slug": "grading-system",
+    "link": "https://www.uttara.ac.bd/grading-system/",
+    "title": {
+      "rendered": "Grading System"
+    },
+    "parent": 0,
+    "menu_order": 215
+  },
+  {
+    "id": 7221,
+    "slug": "payment-guidelines",
+    "link": "https://www.uttara.ac.bd/payment-guidelines/",
+    "title": {
+      "rendered": "Payment Guidelines"
+    },
+    "parent": 0,
+    "menu_order": 251
+  },
+  {
+    "id": 7219,
+    "slug": "international-students",
+    "link": "https://www.uttara.ac.bd/international-students/",
+    "title": {
+      "rendered": "International Students"
+    },
+    "parent": 0,
+    "menu_order": 221
+  },
+  {
+    "id": 7212,
+    "slug": "admission-test",
+    "link": "https://www.uttara.ac.bd/admission-test/",
+    "title": {
+      "rendered": "Admission Test"
+    },
+    "parent": 0,
+    "menu_order": 174
+  },
+  {
+    "id": 7208,
+    "slug": "institutional-quality-assurance-cell",
+    "link": "https://www.uttara.ac.bd/institutional-quality-assurance-cell/",
+    "title": {
+      "rendered": "Institutional Quality Assurance Cell"
+    },
+    "parent": 0,
+    "menu_order": 218
+  },
+  {
+    "id": 7186,
+    "slug": "office-of-finance-and-accounts",
+    "link": "https://www.uttara.ac.bd/office-of-finance-and-accounts/",
+    "title": {
+      "rendered": "Office of Finance and Accounts"
+    },
+    "parent": 0,
+    "menu_order": 233
+  },
+  {
+    "id": 7171,
+    "slug": "office-of-the-proctor",
+    "link": "https://www.uttara.ac.bd/office-of-the-proctor/",
+    "title": {
+      "rendered": "Office of the Proctor"
+    },
+    "parent": 0,
+    "menu_order": 245
+  },
+  {
+    "id": 7169,
+    "slug": "office-of-students-affairs",
+    "link": "https://www.uttara.ac.bd/office-of-students-affairs/",
+    "title": {
+      "rendered": "Office of Students Affairs"
+    },
+    "parent": 0,
+    "menu_order": 241
+  },
+  {
+    "id": 7160,
+    "slug": "office-of-the-registrar",
+    "link": "https://www.uttara.ac.bd/office-of-the-registrar/",
+    "title": {
+      "rendered": "Office of the Registrar"
+    },
+    "parent": 0,
+    "menu_order": 247
+  },
+  {
+    "id": 7157,
+    "slug": "office-of-the-treasurer",
+    "link": "https://www.uttara.ac.bd/office-of-the-treasurer/",
+    "title": {
+      "rendered": "Office of the Treasurer"
+    },
+    "parent": 0,
+    "menu_order": 248
+  },
+  {
+    "id": 7154,
+    "slug": "office-of-the-pro-vice-chancellor",
+    "link": "https://www.uttara.ac.bd/office-of-the-pro-vice-chancellor/",
+    "title": {
+      "rendered": "Office of the Pro Vice Chancellor"
+    },
+    "parent": 0,
+    "menu_order": 244
+  },
+  {
+    "id": 7152,
+    "slug": "office-of-the-founder",
+    "link": "https://www.uttara.ac.bd/office-of-the-founder/",
+    "title": {
+      "rendered": "Office of the Founder"
+    },
+    "parent": 0,
+    "menu_order": 243
+  },
+  {
+    "id": 7144,
+    "slug": "office-of-the-vice-chancellor",
+    "link": "https://www.uttara.ac.bd/office-of-the-vice-chancellor/",
+    "title": {
+      "rendered": "Office of the Vice Chancellor"
+    },
+    "parent": 0,
+    "menu_order": 249
+  },
+  {
+    "id": 7142,
+    "slug": "office-of-it",
+    "link": "https://www.uttara.ac.bd/office-of-it/",
+    "title": {
+      "rendered": "Office of IT"
+    },
+    "parent": 0,
+    "menu_order": 237
+  },
+  {
+    "id": 7113,
+    "slug": "center-for-research-and-training",
+    "link": "https://www.uttara.ac.bd/center-for-research-and-training/",
+    "title": {
+      "rendered": "Center for Research and Training"
+    },
+    "parent": 0,
+    "menu_order": 183
+  },
+  {
+    "id": 7101,
+    "slug": "center-for-clean-energy-research-ccer",
+    "link": "https://www.uttara.ac.bd/center-for-clean-energy-research-ccer/",
+    "title": {
+      "rendered": "Center for Clean Energy Research (CCER)"
+    },
+    "parent": 0,
+    "menu_order": 182
+  },
+  {
+    "id": 7098,
+    "slug": "centre-for-sustainable-nanoparticle-synthesis-csns",
+    "link": "https://www.uttara.ac.bd/centre-for-sustainable-nanoparticle-synthesis-csns/",
+    "title": {
+      "rendered": "Centre for Sustainable Nanoparticle Synthesis (CSNS)"
+    },
+    "parent": 0,
+    "menu_order": 184
+  },
+  {
+    "id": 7096,
+    "slug": "fintech-research-group",
+    "link": "https://www.uttara.ac.bd/fintech-research-group/",
+    "title": {
+      "rendered": "FinTech Research Group"
+    },
+    "parent": 0,
+    "menu_order": 211
+  },
+  {
+    "id": 7094,
+    "slug": "research-innovation",
+    "link": "https://www.uttara.ac.bd/research-innovation/",
+    "title": {
+      "rendered": "Research &amp; Innovation"
+    },
+    "parent": 0,
+    "menu_order": 255
+  },
+  {
+    "id": 7092,
+    "slug": "school-of-science-and-engineering",
+    "link": "https://www.uttara.ac.bd/school-of-science-and-engineering/",
+    "title": {
+      "rendered": "School of Science and Engineering"
+    },
+    "parent": 0,
+    "menu_order": 261
+  },
+  {
+    "id": 7090,
+    "slug": "school-of-education-and-physical-education",
+    "link": "https://www.uttara.ac.bd/school-of-education-and-physical-education/",
+    "title": {
+      "rendered": "School of Education And Physical Education"
+    },
+    "parent": 0,
+    "menu_order": 260
+  },
+  {
+    "id": 7088,
+    "slug": "school-of-arts-and-social-science",
+    "link": "https://www.uttara.ac.bd/school-of-arts-and-social-science/",
+    "title": {
+      "rendered": "School of Arts and Social Science"
+    },
+    "parent": 0,
+    "menu_order": 257
+  },
+  {
+    "id": 7086,
+    "slug": "school-of-civil-environment-and-industrial-engineering",
+    "link": "https://www.uttara.ac.bd/school-of-civil-environment-and-industrial-engineering/",
+    "title": {
+      "rendered": "School of Civil, Environment and Industrial Engineering"
+    },
+    "parent": 0,
+    "menu_order": 259
+  },
+  {
+    "id": 7082,
+    "slug": "school-of-business-administration",
+    "link": "https://www.uttara.ac.bd/school-of-business-administration/",
+    "title": {
+      "rendered": "School of Business Administration"
+    },
+    "parent": 0,
+    "menu_order": 258
+  },
+  {
+    "id": 7072,
+    "slug": "schools",
+    "link": "https://www.uttara.ac.bd/schools/",
+    "title": {
+      "rendered": "Schools"
+    },
+    "parent": 0,
+    "menu_order": 262
+  },
+  {
+    "id": 7070,
+    "slug": "uu-bus-service",
+    "link": "https://www.uttara.ac.bd/uu-bus-service/",
+    "title": {
+      "rendered": "UU Bus Service"
+    },
+    "parent": 0,
+    "menu_order": 268
+  },
+  {
+    "id": 7066,
+    "slug": "explore-our-campus",
+    "link": "https://www.uttara.ac.bd/explore-our-campus/",
+    "title": {
+      "rendered": "Explore Our Campus"
+    },
+    "parent": 0,
+    "menu_order": 206
+  },
+  {
+    "id": 7039,
+    "slug": "admission-procedure",
+    "link": "https://www.uttara.ac.bd/admission-procedure/",
+    "title": {
+      "rendered": "Admission Procedure"
+    },
+    "parent": 0,
+    "menu_order": 173
+  },
+  {
+    "id": 7034,
+    "slug": "entry-requirements",
+    "link": "https://www.uttara.ac.bd/entry-requirements/",
+    "title": {
+      "rendered": "Entry Requirements"
+    },
+    "parent": 0,
+    "menu_order": 205
+  },
+  {
+    "id": 7020,
+    "slug": "campus-life",
+    "link": "https://www.uttara.ac.bd/campus-life/",
+    "title": {
+      "rendered": "Campus Life"
+    },
+    "parent": 0,
+    "menu_order": 180
+  },
+  {
+    "id": 7009,
+    "slug": "uu-at-a-glance",
+    "link": "https://www.uttara.ac.bd/uu-at-a-glance/",
+    "title": {
+      "rendered": "UU at a Glance"
+    },
+    "parent": 0,
+    "menu_order": 267
+  },
+  {
+    "id": 6976,
+    "slug": "faculty-bio",
+    "link": "https://www.uttara.ac.bd/faculty-bio/",
+    "title": {
+      "rendered": "Faculty Bio"
+    },
+    "parent": 0,
+    "menu_order": 209
+  },
+  {
+    "id": 6538,
+    "slug": "employee-details",
+    "link": "https://www.uttara.ac.bd/employee-details/",
+    "title": {
+      "rendered": "Employee Details"
+    },
+    "parent": 0,
+    "menu_order": 203
+  },
+  {
+    "id": 6341,
+    "slug": "job-application-form",
+    "link": "https://www.uttara.ac.bd/job-application-form/",
+    "title": {
+      "rendered": "Job Application Form"
+    },
+    "parent": 0,
+    "menu_order": 222
+  },
+  {
+    "id": 6321,
+    "slug": "founders-scholarship-policy",
+    "link": "https://www.uttara.ac.bd/founders-scholarship-policy/",
+    "title": {
+      "rendered": "Founder&#8217;s Scholarship Policy"
+    },
+    "parent": 0,
+    "menu_order": 212
+  },
+  {
+    "id": 5862,
+    "slug": "uu-logo-resource-socials",
+    "link": "https://www.uttara.ac.bd/uu-logo-resource-socials/",
+    "title": {
+      "rendered": "UU Logo Resource &amp; Socials"
+    },
+    "parent": 0,
+    "menu_order": 220
+  },
+  {
+    "id": 2356,
+    "slug": "home",
+    "link": "https://www.uttara.ac.bd/",
+    "title": {
+      "rendered": "Home"
+    },
+    "parent": 0,
+    "menu_order": 217
+  },
+  {
+    "id": 441,
+    "slug": "faculty",
+    "link": "https://www.uttara.ac.bd/faculty/",
+    "title": {
+      "rendered": "Faculty"
+    },
+    "parent": 0,
+    "menu_order": 207
+  },
+  {
+    "id": 410,
+    "slug": "research",
+    "link": "https://www.uttara.ac.bd/research/",
+    "title": {
+      "rendered": "Research"
+    },
+    "parent": 0,
+    "menu_order": 254
+  },
+  {
+    "id": 408,
+    "slug": "journal-other-publications",
+    "link": "https://www.uttara.ac.bd/journal-other-publications/",
+    "title": {
+      "rendered": "Journal &#038; Other Publications"
+    },
+    "parent": 0,
+    "menu_order": 223
+  },
+  {
+    "id": 378,
+    "slug": "employment-records",
+    "link": "https://www.uttara.ac.bd/employment-records/",
+    "title": {
+      "rendered": "Employment Records"
+    },
+    "parent": 0,
+    "menu_order": 204
+  },
+  {
+    "id": 364,
+    "slug": "academic-calender",
+    "link": "https://www.uttara.ac.bd/academic-calender/",
+    "title": {
+      "rendered": "Academic Calender"
+    },
+    "parent": 0,
+    "menu_order": 168
+  },
+  {
+    "id": 362,
+    "slug": "tuition-fees",
+    "link": "https://www.uttara.ac.bd/tuition-fees/",
+    "title": {
+      "rendered": "Tuition &#038; Fees"
+    },
+    "parent": 0,
+    "menu_order": 264
+  },
+  {
+    "id": 350,
+    "slug": "notice",
+    "link": "https://www.uttara.ac.bd/notice/",
+    "title": {
+      "rendered": "Notice"
+    },
+    "parent": 0,
+    "menu_order": 228
+  },
+  {
+    "id": 339,
+    "slug": "career",
+    "link": "https://www.uttara.ac.bd/career/",
+    "title": {
+      "rendered": "Career"
+    },
+    "parent": 0,
+    "menu_order": 181
+  },
+  {
+    "id": 335,
+    "slug": "administration",
+    "link": "https://www.uttara.ac.bd/administration/",
+    "title": {
+      "rendered": "Advisory Board"
+    },
+    "parent": 0,
+    "menu_order": 171
+  },
+  {
+    "id": 164,
+    "slug": "convocations",
+    "link": "https://www.uttara.ac.bd/convocations/",
+    "title": {
+      "rendered": "Convocations"
+    },
+    "parent": 0,
+    "menu_order": 186
+  },
+  {
+    "id": 124,
+    "slug": "admission",
+    "link": "https://www.uttara.ac.bd/admission/",
+    "title": {
+      "rendered": "Admission"
+    },
+    "parent": 0,
+    "menu_order": 172
+  },
+  {
+    "id": 121,
+    "slug": "department-of-textile-engineering",
+    "link": "https://www.uttara.ac.bd/department-of-textile-engineering/",
+    "title": {
+      "rendered": "Department of Textile Engineering"
+    },
+    "parent": 0,
+    "menu_order": 201
+  },
+  {
+    "id": 119,
+    "slug": "department-of-fashion-design-technology",
+    "link": "https://www.uttara.ac.bd/department-of-fashion-design-technology/",
+    "title": {
+      "rendered": "Department of Fashion Design &#038; Technology"
+    },
+    "parent": 0,
+    "menu_order": 195
+  },
+  {
+    "id": 117,
+    "slug": "department-of-civil-engineering",
+    "link": "https://www.uttara.ac.bd/department-of-civil-engineering/",
+    "title": {
+      "rendered": "Department of Civil Engineering"
+    },
+    "parent": 0,
+    "menu_order": 189
+  },
+  {
+    "id": 114,
+    "slug": "contact-us",
+    "link": "https://www.uttara.ac.bd/contact-us/",
+    "title": {
+      "rendered": "Contact Us"
+    },
+    "parent": 0,
+    "menu_order": 185
+  },
+  {
+    "id": 112,
+    "slug": "upcoming-events",
+    "link": "https://www.uttara.ac.bd/upcoming-events/",
+    "title": {
+      "rendered": "Upcoming Events"
+    },
+    "parent": 0,
+    "menu_order": 266
+  },
+  {
+    "id": 110,
+    "slug": "achievements-social-responsibilities",
+    "link": "https://www.uttara.ac.bd/achievements-social-responsibilities/",
+    "title": {
+      "rendered": "Achievements &#038; Social Responsibilities"
+    },
+    "parent": 0,
+    "menu_order": 170
+  },
+  {
+    "id": 107,
+    "slug": "news-events",
+    "link": "https://www.uttara.ac.bd/news-events/",
+    "title": {
+      "rendered": "News &#038; Events"
+    },
+    "parent": 0,
+    "menu_order": 226
+  },
+  {
+    "id": 36,
+    "slug": "department-of-english",
+    "link": "https://www.uttara.ac.bd/department-of-english/",
+    "title": {
+      "rendered": "Department Of English"
+    },
+    "parent": 0,
+    "menu_order": 193
+  },
+  {
+    "id": 34,
+    "slug": "department-of-bengali",
+    "link": "https://www.uttara.ac.bd/department-of-bengali/",
+    "title": {
+      "rendered": "Department of Bengali"
+    },
+    "parent": 0,
+    "menu_order": 187
+  },
+  {
+    "id": 32,
+    "slug": "department-of-mathematics",
+    "link": "https://www.uttara.ac.bd/department-of-mathematics/",
+    "title": {
+      "rendered": "Department of Mathematics"
+    },
+    "parent": 0,
+    "menu_order": 198
+  },
+  {
+    "id": 30,
+    "slug": "department-of-islamic-studies",
+    "link": "https://www.uttara.ac.bd/department-of-islamic-studies/",
+    "title": {
+      "rendered": "Department of Islamic Studies"
+    },
+    "parent": 0,
+    "menu_order": 196
+  },
+  {
+    "id": 28,
+    "slug": "department-of-physics",
+    "link": "https://www.uttara.ac.bd/department-of-physics/",
+    "title": {
+      "rendered": "Department of Physics"
+    },
+    "parent": 0,
+    "menu_order": 200
+  },
+  {
+    "id": 24,
+    "slug": "department-of-education",
+    "link": "https://www.uttara.ac.bd/department-of-education/",
+    "title": {
+      "rendered": "Department of Education"
+    },
+    "parent": 0,
+    "menu_order": 191
+  },
+  {
+    "id": 22,
+    "slug": "department-of-physical-education",
+    "link": "https://www.uttara.ac.bd/department-of-physical-education/",
+    "title": {
+      "rendered": "Department of Physical Education"
+    },
+    "parent": 0,
+    "menu_order": 199
+  },
+  {
+    "id": 20,
+    "slug": "department-of-law",
+    "link": "https://www.uttara.ac.bd/department-of-law/",
+    "title": {
+      "rendered": "Department of Law"
+    },
+    "parent": 0,
+    "menu_order": 197
+  },
+  {
+    "id": 18,
+    "slug": "department-of-business-administration",
+    "link": "https://www.uttara.ac.bd/department-of-business-administration/",
+    "title": {
+      "rendered": "Department of Business Administration"
+    },
+    "parent": 0,
+    "menu_order": 188
+  },
+  {
+    "id": 16,
+    "slug": "department-of-cse",
+    "link": "https://www.uttara.ac.bd/department-of-cse/",
+    "title": {
+      "rendered": "Department of CSE"
+    },
+    "parent": 0,
+    "menu_order": 190
+  },
+  {
+    "id": 13,
+    "slug": "department-of-eee",
+    "link": "https://www.uttara.ac.bd/department-of-eee/",
+    "title": {
+      "rendered": "Department of EEE"
+    },
+    "parent": 0,
+    "menu_order": 192
+  },
+  {
+    "id": 4144,
+    "slug": "about-us",
+    "link": "https://www.uttara.ac.bd/about-us/",
+    "title": {
+      "rendered": "About us"
+    },
+    "parent": 0,
+    "menu_order": 167
+  }
+]

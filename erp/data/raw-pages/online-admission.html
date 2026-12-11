@@ -1,0 +1,568 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Online Admission</title>
+    <link href="https://erp.uttara.ac.bd/temp/assets/img/favicon.png" rel="icon">
+<link href="https://erp.uttara.ac.bd/temp/assets/img/apple-touch-icon.svg" rel="apple-touch-icon">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/bootstrap-icons.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/style.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/custom.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/toastr.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://erp.uttara.ac.bd/temp/assets/css/select2.min.css">
+<meta name="csrf-token" content="CDyB1A7pECGy62W44uPBQ1NQcmAXBCr3uOUIDx29">
+<meta name="robots" content="noindex, nofollow">
+<style>
+    .blink {
+        animation: blinker 3.5s linear infinite;
+        color: maroon;
+        font-family: sans-serif;
+    }
+    @keyframes blinker {
+        50% {
+            opacity: 0;
+        }
+    }
+    .card-header{
+        padding: 5px 5px !important;
+        border-radius: 0px;
+    }
+    .bg-secondary{
+        background: #E3E5EC !important;
+    }
+    .card-header:first-child{
+        border-radius: 0px;
+    }
+</style>
+
+    
+    
+</head>
+
+<body>
+    <main>
+        <div class="container bg-light">
+            <section class="min-vh-100 d-flex flex-column align-items-center justify-content-center">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-md-8">
+                            <img style="width: 100%;border-radius: 10px 10px 2px 2px" src="https://www.uttara.ac.bd/wp-content/uploads/2026/10/Admission_Spring_rise_2027.jpeg" alt="banner">
+                            <div class="card" style="margin-bottom: 0px;">
+                                <div class="card-body">
+                                    <div class="mt-4">
+                                        <div class="d-flex justify-content-center mb-2">
+                                            <img src="https://erp.uttara.ac.bd/temp/assets/img/uu_brand_logo.png" style="height: 80px" alt="logo">
+                                        </div>
+                                        <div class="row justify-content-center text-center">
+                                            <div class="col-auto">
+                                                <a target="_blank" href="https://uttara.ac.bd" class="mx-1 text-dark" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Official Webiste"><i class="bi bi-globe"></i></a>
+                                                <a target="_blank" href="https://www.facebook.com/UttaraUniversity" class="mx-1 text-dark" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Facebook Page"><i class="bi bi-facebook"></i></a>
+                                                <a href="#" class="mx-1 text-dark copy-btn" data-copy="admission@uttara.ac.bd" data-bs-toggle="tooltip" data-bs-placement="bottom" title="admission@uttara.ac.bd" aria-label="Copy email"> <i class="bi bi-envelope-fill"></i> </a>
+                                                <a href="#" class="mx-1 text-dark copy-btn" data-copy="09640888000" data-bs-toggle="tooltip" data-bs-placement="bottom" title="09640888000" aria-label="Copy phone"> <i class="bi bi-phone-fill"></i> </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <h4 class="font-weight-bold text-center">Online Admission Information Form</h4>
+                                    <div style="text-align: center">
+                                        <a style="font-size: 12px;border: 1px solid #1D45B5;border-radius: 4px;padding: 0 7px;" target="_blank" href="https://erp.uttara.ac.bd/tuition-fee-calculator" class="font-weight-bold">Tuition Fee Calculator</a>
+                                        <a style="font-size: 12px;border: 1px solid maroon;border-radius: 4px;padding: 0 7px;" target="_blank" href="https://uttara.ac.bd/tuition-fees/" class="font-weight-bold maroon">Check Tuition Fees</a>
+                                        <a style="font-size: 12px;border: 1px solid #1D45B5;border-radius: 4px;padding: 0 7px;" target="_blank" href="https://uttara.ac.bd/scholarship-policy/" class="font-weight-bold">Scholarship Opportunities</a>
+                                    </div>
+                                                                        <form id="online_admission_frm" class="row mt-2 g-3 form-prevent" method="POST" action="https://erp.uttara.ac.bd/store/online-admission" enctype="multipart/form-data">
+                                        <input type="hidden" name="_token" value="CDyB1A7pECGy62W44uPBQ1NQcmAXBCr3uOUIDx29">                                        <div class="card">
+                                            <div class="card-header bg-secondary">Basic Information</div>
+                                            <div class="card-body">
+                                                <div class="row mt-3">
+                                                    <div class="col-md-6">
+                                                        <div class="form-group mb-2">
+                                                            <label class="form-label">Admission Year <span class="required-mask">*</span></label>
+                                                            <select class="form-select" id="admission_year" name="admission_year" required="">
+                                                                <option value="2027" selected="">2027</option>
+                                                            </select>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="form-group mb-2">
+                                                            <label class="form-label">Semester <span class="required-mask">*</span></label>
+                                                            <select class="form-select" id="semester_id" name="semester_id" required="">
+                                                                <option value="1" selected="">Spring</option>
+                                                            </select>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="form-group mb-2">
+                                                            <label class="form-label">Department <span class="required-mask">*</span></label>
+                                                            <select class="form-select" name="department_id" id="department_option" onchange="javascript:get_admission_program(this.value)" required="">
+                                                                <option value="">-- Select --</option>
+                                                                                                                                                                                                <option value="4">Department of Business Administration</option>
+                                                                                                                                <option value="5">Department of Bangla</option>
+                                                                                                                                <option value="6">Department of Civil Engineering</option>
+                                                                                                                                <option value="8">Department of Computer Science and Engineering</option>
+                                                                                                                                <option value="9">Department of Education</option>
+                                                                                                                                <option value="10">Department of Electrical and Electronic Engineering</option>
+                                                                                                                                <option value="11">Department of English</option>
+                                                                                                                                <option value="13">Department of Fashion Design and Technology</option>
+                                                                                                                                <option value="14">Department of Islamic Studies</option>
+                                                                                                                                <option value="16">Department of Law</option>
+                                                                                                                                <option value="18">Department of Mathematics</option>
+                                                                                                                                <option value="19">Department of Physical Education</option>
+                                                                                                                                <option value="20">Department of Physics</option>
+                                                                                                                                <option value="23">Department of Textile Engineering</option>
+                                                                                                                                                                                            </select>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="form-group mb-2">
+                                                            <label class="form-label">Program <span class="required-mask">*</span></label>
+                                                            <select class="form-select" name="program_id" id="program_option" required="">
+                                                                <option value="">-- Select --</option>
+                                                                                                                                                                                            </select>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="form-group mb-2">
+                                                            <label class="form-label">Full Name <span class="required-mask">*</span></label>
+                                                            <input type="text" maxlength="255" class="form-control uppercase" id="name" name="name" value="" required="">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="form-group mb-2">
+                                                            <label class="form-label">Phone Number <span class="required-mask">*</span></label>
+                                                            <input type="text" maxlength="11" class="form-control" id="phone" name="phone" value="" pattern="[0-9]{11}" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');" required="">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="form-group mb-2">
+                                                            <label class="form-label">Email <span class="required-mask">*</span></label>
+                                                            <input type="email" maxlength="255" class="form-control" id="email" name="email" value="" required="">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6">
+                                                        <div class="form-group mb-2">
+                                                            <label class="form-label">How did you hear about us? <span class="required-mask">*</span></label>
+                                                            <select class="form-select" id="source_id" name="source_id" required="">
+                                                                <option value="">-- Select --</option>
+                                                                                                                                <option value="4">Facebook / Messenger</option>
+                                                                                                                                <option value="15">Google</option>
+                                                                                                                                <option value="14">Youtube</option>
+                                                                                                                                <option value="3">Website</option>
+                                                                                                                                <option value="2">TV Scrolling</option>
+                                                                                                                                <option value="16">Online Newspaper</option>
+                                                                                                                                <option value="1">Newspaper</option>
+                                                                                                                                <option value="7">Banner</option>
+                                                                                                                                <option value="8">Signboard</option>
+                                                                                                                                <option value="36">Ambassador</option>
+                                                                                                                                <option value="11">Self (UU Students)</option>
+                                                                                                                                <option value="35">Social Media Executive</option>
+                                                                                                                                <option value="6">UU Alumni</option>
+                                                                                                                                <option value="5">Existing Student</option>
+                                                                                                                                <option value="19">Self (Outsider)</option>
+                                                                                                                                <option value="33">Moderators</option>
+                                                                                                                                <option value="26">Dropout Students</option>
+                                                                                                                                <option value="22">Student Visited UU</option>
+                                                                                                                                <option value="37">Email</option>
+                                                                                                                                <option value="24">Teacher Outside</option>
+                                                                                                                                <option value="20">Cell Phone</option>
+                                                                                                                                <option value="12">Message (SMS)</option>
+                                                                                                                                <option value="10">UU Employee</option>
+                                                                                                                                <option value="9">UU Teacher</option>
+                                                                                                                                <option value="25">Duet Campaign</option>
+                                                                                                                                <option value="21">Neighbour</option>
+                                                                                                                                <option value="34">Others</option>
+                                                                                                                            </select>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-12">
+                                                        <div class="form-group mb-2">
+                                                            <label class="form-label">Who assisted you for your admission?</label>
+                                                            <input type="text" maxlength="255" class="form-control uppercase" id="assisted_by" name="assisted_by" value="">
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="card">
+                                            <div class="card-header bg-secondary">Academic Result</div>
+                                            <div class="card-body">
+                                                <div class="row mt-3">
+                                                    <div class="col-md-4">
+                                                        <div class="form-group mb-2">
+                                                            <label class="form-label">SSC/Equivalent</label>
+                                                            <input type="text" id="ssc" name="ssc" value="" maxlength="15" class="form-control uppercase">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-4">
+                                                        <div class="form-group mb-2">
+                                                            <label class="form-label">HSC/Equivalent</label>
+                                                            <input type="text" id="hsc" name="hsc" value="" maxlength="15" class="form-control uppercase">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-4">
+                                                        <div class="form-group mb-2">
+                                                            <label class="form-label">Honors/Equivalent/Other</label>
+                                                            <input type="text" id="honors" name="honors" value="" maxlength="15" class="form-control uppercase">
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-12 text-center">
+                                                        <a href="javascript:void(0)" id="preview" class="btn btn-primary mt-3">Preview Information</a>
+                                                        <div class="modal fade" id="admission_preview">
+                                                            <div class="modal-dialog">
+                                                                <div class="modal-content">
+                                                                    <div class="modal-header">
+                                                                        <h5 class="modal-title">Preview Information</h5>
+                                                                        <button type="button" class="close" data-bs-dismiss="modal">×</button>
+                                                                    </div>
+                                                                    <div class="modal-body">
+                                                                        <div class="table-responsive">
+                                                                            <table class="table table-bordered table-hover table-sm">
+                                                                                <tbody><tr>
+                                                                                    <td style="width: 40%;background: #f7f3f3;white-space: initial">Admission Year</td>
+                                                                                    <td style="width: 60%"><span id="semester_value"></span> <span id="admission_year_value"></span></td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td style="width: 40%;background: #f7f3f3;white-space: initial">Department</td>
+                                                                                    <td style="width: 60%;white-space: initial"><span id="department_value"></span></td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td style="width: 40%;background: #f7f3f3;white-space: initial">Program</td>
+                                                                                    <td style="width: 60%;white-space: initial"><span id="program_value"></span></td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td style="width: 40%;background: #f7f3f3;white-space: initial">Full Name</td>
+                                                                                    <td style="width: 60%;white-space: initial"><span id="name_value"></span></td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td style="width: 40%;background: #f7f3f3;white-space: initial">Email</td>
+                                                                                    <td style="width: 60%;white-space: initial"><span id="email_value"></span></td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td style="width: 40%;background: #f7f3f3;white-space: initial">Phone</td>
+                                                                                    <td style="width: 60%;white-space: initial"><span id="phone_value"></span></td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td style="width: 40%;background: #f7f3f3;white-space: initial">How did you hear about us?</td>
+                                                                                    <td style="width: 60%;white-space: initial"><span id="source_value"></span></td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td style="width: 40%;background: #f7f3f3;white-space: initial">SSC/Equivalent</td>
+                                                                                    <td style="width: 60%;white-space: initial"><span id="ssc_value"></span></td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td style="width: 40%;background: #f7f3f3;white-space: initial">HSC/Equivalent</td>
+                                                                                    <td style="width: 60%;white-space: initial"><span id="hsc_value"></span></td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td style="width: 40%;background: #f7f3f3;white-space: initial">Honors/Equivalent/Other</td>
+                                                                                    <td style="width: 60%;white-space: initial"><span id="hons_value"></span></td>
+                                                                                </tr>
+                                                                                <tr>
+                                                                                    <td style="width: 40%;background: #f7f3f3;white-space: initial">Who assisted you for your admission?</td>
+                                                                                    <td style="width: 60%;white-space: initial"><span id="assisted_by_value"></span></td>
+                                                                                </tr>
+                                                                            </tbody></table>
+                                                                        </div>
+                                                                        <div class="alert alert-primary alert-dismissible fade show mt-3 text-center" role="alert">
+                                                                            <h4 class="alert-heading font-weight-bold">Preview Confirmation!</h4>
+                                                                            <p class="font-weight-bold">Please check the information properly and if all the provided information are correct then click <span class="maroon">Submit Application</span> button</p>
+                                                                            <button type="button" id="frm_submit" class="btn btn-primary form-prevent-multiple-submit">Submit Application</button>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                                                        <!-- <div class="row mt-3">
+                                        <div class="col-md-4">
+                                            <div class="d-grid gap-2 mb-2">
+                                                <button style="font-size: 12px" class="btn btn-secondary font-weight-bold" type="button">Pay Your Admission Fee <i class="bi bi-chevron-double-right"></i></button>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="d-grid gap-2 mb-2">
+                                                <button style="font-size: 12px" class="btn btn-outline-danger font-weight-bold" type="button">bKash (Merchant) 01856484521</button>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="d-grid gap-2 mb-2">
+                                                <button style="font-size: 12px" class="btn btn-outline-danger font-weight-bold" type="button">Rocket (Merchant) 018564845214</button>
+                                            </div>
+                                        </div>
+                                    </div> -->
+                                </div>
+                            </div> 
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="https://erp.uttara.ac.bd/temp/assets/js/jquery.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/main.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/toastr.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/select2.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/custom.js"></script>
+
+<script type="text/javascript">
+    $('.form-select').each(function() {
+        $(this).select2({
+            dropdownParent: $(this).parent()
+        });
+    });
+</script>
+<script>
+    $(document).ready(function() {
+        $('.modal').appendTo("body");
+    });
+</script>
+<script type="text/javascript">
+    (function() {
+        $('.form-prevent').on('submit', function() {
+            $('.form-prevent-multiple-submit').attr('disabled', 'true');
+            $('.form-prevent-multiple-submit').html('Processing...');
+        });
+    })();
+</script>
+<script>
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function(tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+</script>
+ 
+    <script>
+    
+    
+    
+        
+    </script>    <script>
+        function get_admission_program(did) {
+            var did = did;
+            if (did !== "") {
+                $.ajaxSetup({
+                    headers: {
+                        'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+                    }
+                });
+                $.ajax({
+                    type: 'GET',
+                    url: '/load/admission-program',
+                    dataType: 'json',
+                    data: {
+                        'did': did
+                    },
+                    success: function(response) {
+                        var obj = response;
+                        if (obj.output === "success") {
+                            console.log(obj.program_list);
+                            $('#program_option').html('');
+                            $('#program_option').html('<option value="">-- Select --</option>');
+                            $.each(obj.program_list, function(key, Event) {
+                                $('#program_option').append($('<option>', {
+                                    value: Event.id,
+                                    text: Event.name
+                                }));
+                            });
+                        } else {
+                            toastr.options = {
+                                "closeButton": true,
+                                "progressBar": true
+                            }, toastr.error(obj.msg);
+                        }
+                    }
+                });
+            } else {
+                toastr.options = {
+                    "closeButton": true,
+                    "progressBar": true
+                }, toastr.error("Invalid parameter");
+            }
+        }
+    </script>
+    <script>
+        $("#preview").click(function() {
+            const form = $("#online_admission_frm")[0];
+            const phoneInput = $("#phone")[0];
+            if (phoneInput.validity.patternMismatch) {
+                phoneInput.setCustomValidity("Phone number length must be 11 digits");
+            } else {
+                phoneInput.setCustomValidity("");
+            }
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+            var admy = $("#admission_year").val();
+            var adms = $("#semester_id").val();
+            var dept = $("#department_option").val();
+            var prog = $("#program_option").val();
+            var name = $("#name").val().toUpperCase();
+            var phone = $("#phone").val();
+            var email = $("#email").val();
+            var srid = $("#source_id").val();
+            var ssc = $("#ssc").val();
+            var hsc = $("#hsc").val();
+            var honors = $("#honors").val();
+            var assisted_by = $("#assisted_by").val().toUpperCase();
+            if (admy === "") {
+                $("#admission_year_value").html('--');
+            } else {
+                $("#admission_year_value").html($("#admission_year option:selected").text());
+            }
+            if (adms === "") {
+                $("#semester_value").html('--');
+            } else {
+                $("#semester_value").html($("#semester_id option:selected").text());
+            }
+            if (dept === "") {
+                $("#department_value").html('--');
+            } else {
+                $("#department_value").html($("#department_option option:selected").text());
+            }
+            if (prog === "") {
+                $("#program_value").html('--');
+            } else {
+                $("#program_value").html($("#program_option option:selected").text());
+            }
+            if (name === "") {
+                $("#name_value").html('--');
+            } else {
+                $("#name_value").html($("#name").val().toUpperCase());
+            }
+            if (phone === "") {
+                $("#phone_value").html('--');
+            } else {
+                $("#phone_value").html($("#phone").val());
+            }
+            if (email === "") {
+                $("#email_value").html('--');
+            } else {
+                $("#email_value").html($("#email").val());
+            }
+            if (srid === "") {
+                $("#source_value").html('--');
+            } else {
+                $("#source_value").html($("#source_id option:selected").text());
+            }
+            if (ssc === "") {
+                $("#ssc_value").html('--');
+            } else {
+                $("#ssc_value").html($("#ssc ").val());
+            }
+            if (hsc === "") {
+                $("#hsc_value").html('--');
+            } else {
+                $("#hsc_value").html($("#hsc ").val());
+            }
+            if (honors === "") {
+                $("#hons_value").html('--');
+            } else {
+                $("#hons_value").html($("#honors ").val());
+            }
+            if (assisted_by === "") {
+                $("#assisted_by_value").html('--');
+            } else {
+                $("#assisted_by_value").html($("#assisted_by ").val().toUpperCase());
+            }
+            new bootstrap.Modal(document.getElementById("admission_preview")).show();
+        });
+        $("#phone").on("input", function () {
+            this.setCustomValidity("");
+        });
+    </script>
+    <script>
+        $("#frm_submit").click(function() {
+            $("#online_admission_frm").submit();
+        });
+    </script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Init all bootstrap tooltips
+            const tooltipTriggerList = Array.from(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+            const tooltipList = tooltipTriggerList.map(function(el) {
+                return new bootstrap.Tooltip(el, {
+                    trigger: 'hover focus'
+                }); // keep normal hover behavior
+            });
+
+            // Click handler for copy buttons
+            document.querySelectorAll('.copy-btn').forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const text = btn.getAttribute('data-copy') || '';
+                    if (!text) return;
+
+                    // Attempt Clipboard API
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(text).then(() => {
+                            showCopiedTooltip(btn);
+                        }).catch(() => {
+                            fallbackCopy(text, btn);
+                        });
+                    } else {
+                        fallbackCopy(text, btn);
+                    }
+                });
+            });
+
+            function fallbackCopy(text, btn) {
+                // fallback for older browsers
+                const input = document.createElement('textarea');
+                input.value = text;
+                input.style.position = 'fixed'; // avoid scrolling to bottom
+                input.style.left = '-9999px';
+                document.body.appendChild(input);
+                input.select();
+                try {
+                    document.execCommand('copy');
+                    showCopiedTooltip(btn);
+                } catch (err) {
+                    console.warn('Copy failed', err);
+                }
+                document.body.removeChild(input);
+            }
+
+            function showCopiedTooltip(btn) {
+                // get bootstrap tooltip instance
+                let instance = bootstrap.Tooltip.getInstance(btn);
+                const original = btn.getAttribute('data-bs-original-title') || btn.getAttribute('title') || '';
+
+                // If no instance (shouldn't happen), create one
+                if (!instance) {
+                    instance = new bootstrap.Tooltip(btn);
+                }
+
+                // change content to "Copied!" and show
+                // Bootstrap 5 supports setContent
+                try {
+                    instance.setContent({
+                        '.tooltip-inner': 'Copied!'
+                    });
+                } catch (e) {
+                    // older bootstrap may require changing title attribute
+                    btn.setAttribute('data-bs-original-title', 'Copied!');
+                }
+                instance.show();
+
+                // restore original after short delay
+                setTimeout(() => {
+                    try {
+                        instance.setContent({
+                            '.tooltip-inner': original
+                        });
+                    } catch (e) {
+                        btn.setAttribute('data-bs-original-title', original);
+                    }
+                }, 1200);
+            }
+        });
+    </script>
+
+
+</body></html>

@@ -1,0 +1,29 @@
+{
+  "name": "uttara-university-erp",
+  "version": "1.0.0",
+  "description": "Complete local full-stack reconstruction of https://erp.uttara.ac.bd/ (MYUU ERP)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "sync": "node scripts/sync-erp.mjs",
+    "migrate": "node --no-warnings scripts/migrate-sqlite.mjs",
+    "verify": "node --no-warnings scripts/verify-erp.mjs"
+  },
+  "author": {
+    "name": "FS FERDOWS",
+    "email": "fsferdows@icloud.com",
+    "url": "https://github.com/fsferdows"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fsferdows/uttara-university.git",
+    "directory": "erp"
+  },
+  "homepage": "https://github.com/fsferdows/uttara-university/tree/main/erp#readme",
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "compression": "^1.8.0",
+    "express": "^4.21.2"
+  }
+}

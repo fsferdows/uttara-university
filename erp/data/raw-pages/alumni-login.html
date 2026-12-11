@@ -1,0 +1,237 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Alumni Login</title>
+    <link href="https://erp.uttara.ac.bd/temp/assets/img/favicon.png" rel="icon">
+<link href="https://erp.uttara.ac.bd/temp/assets/img/apple-touch-icon.svg" rel="apple-touch-icon">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/bootstrap-icons.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/style.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/custom.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/toastr.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://erp.uttara.ac.bd/temp/assets/css/select2.min.css">
+<meta name="csrf-token" content="vhYJWUdFX30BVWKXCevVAEur2gZ5Tm3Z0LIEOBAA">
+<meta name="robots" content="noindex, nofollow">
+<style>
+    .blink {
+        animation: blinker 3.5s linear infinite;
+        color: maroon;
+        font-family: sans-serif;
+    }
+    @keyframes blinker {
+        50% {
+            opacity: 0;
+        }
+    }
+    .card-header{
+        padding: 5px 5px !important;
+        border-radius: 0px;
+    }
+    .bg-secondary{
+        background: #E3E5EC !important;
+    }
+    .card-header:first-child{
+        border-radius: 0px;
+    }
+</style>
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <section class="d-flex flex-column align-items-center justify-content-center">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-md-9 d-flex flex-column align-items-center justify-content-center">
+                            <div class="card mb-3">
+                                <div class="card-body">
+                                    <div class="mt-4">
+                                        <div class="d-flex justify-content-center mb-2">
+                                            <img src="https://erp.uttara.ac.bd/temp/assets/img/uu_brand_logo.png" style="height: 80px" alt="logo">
+                                        </div>
+                                        <div class="row justify-content-center text-center">
+                                            <div class="col-auto">
+                                                <a target="_blank" href="https://uttara.ac.bd" class="mx-1 text-dark" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Official Webiste"><i class="bi bi-globe"></i></a>
+                                                <a target="_blank" href="https://www.facebook.com/groups/uualumniassociation" class="mx-1 text-dark" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Facebook Page"><i class="bi bi-facebook"></i></a>
+                                                <a href="#" class="mx-1 text-dark copy-btn" data-copy="alumni@uttara.ac.bd" data-bs-toggle="tooltip" data-bs-placement="bottom" title="alumni@uttara.ac.bd" aria-label="Copy email"> <i class="bi bi-envelope-fill"></i> </a>
+                                                <a href="#" class="mx-1 text-dark copy-btn" data-copy="01872607359" data-bs-toggle="tooltip" data-bs-placement="bottom" title="01872607359" aria-label="Copy phone"> <i class="bi bi-phone-fill"></i> </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row mt-4">
+                                        <div class="col-md-6">
+                                            <div class="card">
+                                                <div class="card-body">
+                                                    <h6 style="font-weight: bold;margin-top: 10px;margin-bottom: 20px;text-align: center;font-size: 20px">Alumni Login</h6>
+                                                    <form class="row g-3 form-prevent" method="POST" action="https://erp.uttara.ac.bd/alumni-authenticate">
+                                                        <input type="hidden" name="_token" value="vhYJWUdFX30BVWKXCevVAEur2gZ5Tm3Z0LIEOBAA">                                                        <div class="col-12">
+                                                            <div class="form-floating">
+                                                                <input type="text" class="form-control" id="alumni_id" name="alumni_id" value="" placeholder="Enter Alumni ID" required="">
+                                                                <label for="username">Alumni ID</label>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-12">
+                                                            <div class="form-floating">
+                                                                <input type="password" class="form-control" id="password" name="password" value="" placeholder="Enter Password" required="">
+                                                                <label for="password">Password</label>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-12">
+                                                            <button class="btn btn-primary w-100 form-prevent-multiple-submit" type="submit" style="background: #1D45B5;border: 1px solid #1D45B5">LOGIN</button>
+                                                        </div>
+                                                        <div class="col-12">
+                                                            <p class="small mb-0"><i class="bi bi-lock-fill"></i> Forgot your password? <a href="https://erp.uttara.ac.bd/alumni-forget-password" class="font-weight-bold">Click here</a></p>
+                                                            <p class="small mb-0"><i class="bi bi-people-fill"></i> Not registered yet as alumni? <a href="https://erp.uttara.ac.bd/alumni-registration" class="font-weight-bold">Register now</a></p>
+                                                        </div>
+                                                    </form>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <h6 style="font-weight: bold;margin-top: 10px;text-align: center;font-size: 20px;margin-bottom: 0">Alumni Database Management</h6>
+                                            <p style="font-size: 14px;font-weight: bold;text-align: center;margin: 0">Office of External Affairs - Uttara University</p>
+                                            <p style="font-size: 13px;font-weight: bold;margin: 0">Instructions:</p>
+                                            <p style="font-size: 13px;margin: 0">If you are a Uttara University alumnus/alumna and don't have your login details, then please complete the <a href="https://erp.uttara.ac.bd/alumni-registration" class="font-weight-bold">registration</a> process. After that, we will verify your details and send you the login details.</p>
+                                            <p style="font-size: 13px;margin: 0">If you already have your login details, then login into your account and access your profile information.</p>
+                                            <p style="font-size: 13px;font-weight: bold;margin: 0">Contact:</p>
+                                            <p style="font-size: 13px;margin: 0">For any further query please contact us at:</p>
+                                            <ul>
+                                                <li style="font-size: 13px;margin: 0">Office of External Affairs, Uttara University</li>
+                                                <li style="font-size: 13px;margin: 0">Phone: +8801872607359</li>
+                                                <li style="font-size: 13px;margin: 0">Email: alumni@uttara.ac.bd</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="https://erp.uttara.ac.bd/temp/assets/js/jquery.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/main.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/toastr.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/select2.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/custom.js"></script>
+
+<script type="text/javascript">
+    $('.form-select').each(function() {
+        $(this).select2({
+            dropdownParent: $(this).parent()
+        });
+    });
+</script>
+<script>
+    $(document).ready(function() {
+        $('.modal').appendTo("body");
+    });
+</script>
+<script type="text/javascript">
+    (function() {
+        $('.form-prevent').on('submit', function() {
+            $('.form-prevent-multiple-submit').attr('disabled', 'true');
+            $('.form-prevent-multiple-submit').html('Processing...');
+        });
+    })();
+</script>
+<script>
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function(tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+</script>
+ 
+    <script>
+    
+    
+    
+        
+    </script>    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Init all bootstrap tooltips
+            const tooltipTriggerList = Array.from(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+            const tooltipList = tooltipTriggerList.map(function(el) {
+                return new bootstrap.Tooltip(el, {
+                    trigger: 'hover focus'
+                }); // keep normal hover behavior
+            });
+
+            // Click handler for copy buttons
+            document.querySelectorAll('.copy-btn').forEach(btn => {
+                btn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const text = btn.getAttribute('data-copy') || '';
+                    if (!text) return;
+
+                    // Attempt Clipboard API
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(text).then(() => {
+                            showCopiedTooltip(btn);
+                        }).catch(() => {
+                            fallbackCopy(text, btn);
+                        });
+                    } else {
+                        fallbackCopy(text, btn);
+                    }
+                });
+            });
+
+            function fallbackCopy(text, btn) {
+                // fallback for older browsers
+                const input = document.createElement('textarea');
+                input.value = text;
+                input.style.position = 'fixed'; // avoid scrolling to bottom
+                input.style.left = '-9999px';
+                document.body.appendChild(input);
+                input.select();
+                try {
+                    document.execCommand('copy');
+                    showCopiedTooltip(btn);
+                } catch (err) {
+                    console.warn('Copy failed', err);
+                }
+                document.body.removeChild(input);
+            }
+
+            function showCopiedTooltip(btn) {
+                // get bootstrap tooltip instance
+                let instance = bootstrap.Tooltip.getInstance(btn);
+                const original = btn.getAttribute('data-bs-original-title') || btn.getAttribute('title') || '';
+
+                // If no instance (shouldn't happen), create one
+                if (!instance) {
+                    instance = new bootstrap.Tooltip(btn);
+                }
+
+                // change content to "Copied!" and show
+                // Bootstrap 5 supports setContent
+                try {
+                    instance.setContent({
+                        '.tooltip-inner': 'Copied!'
+                    });
+                } catch (e) {
+                    // older bootstrap may require changing title attribute
+                    btn.setAttribute('data-bs-original-title', 'Copied!');
+                }
+                instance.show();
+
+                // restore original after short delay
+                setTimeout(() => {
+                    try {
+                        instance.setContent({
+                            '.tooltip-inner': original
+                        });
+                    } catch (e) {
+                        btn.setAttribute('data-bs-original-title', original);
+                    }
+                }, 1200);
+            }
+        });
+    </script>
+
+
+</body></html>

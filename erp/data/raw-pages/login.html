@@ -1,0 +1,204 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Login</title>
+    <link href="https://erp.uttara.ac.bd/temp/assets/img/favicon.png" rel="icon">
+<link href="https://erp.uttara.ac.bd/temp/assets/img/apple-touch-icon.svg" rel="apple-touch-icon">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/bootstrap-icons.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/style.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/custom.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/toastr.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://erp.uttara.ac.bd/temp/assets/css/select2.min.css">
+<meta name="csrf-token" content="lGpiiIEaUMYb6riL0I3dxMlhqjir5oPugo1GIZYd">
+<meta name="robots" content="noindex, nofollow">
+<style>
+    .blink {
+        animation: blinker 3.5s linear infinite;
+        color: maroon;
+        font-family: sans-serif;
+    }
+    @keyframes blinker {
+        50% {
+            opacity: 0;
+        }
+    }
+    .card-header{
+        padding: 5px 5px !important;
+        border-radius: 0px;
+    }
+    .bg-secondary{
+        background: #E3E5EC !important;
+    }
+    .card-header:first-child{
+        border-radius: 0px;
+    }
+</style>
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <section class="min-vh-100 d-flex flex-column align-items-center justify-content-center py-4">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-4 col-md-6 d-flex flex-column align-items-center justify-content-center">
+                            <div class="card mb-3">
+                                <div class="card-body">
+                                    <div class="mt-4 mb-4">
+                                        <div class="d-flex justify-content-center mb-2">
+                                            <a href="https://uttara.ac.bd"><img src="https://erp.uttara.ac.bd/temp/assets/img/header_logo.png" style="height: 80px" alt="logo"></a>
+                                        </div>
+                                        <div class="d-flex justify-content-center">
+                                            <a href="https://uttara.ac.bd" class="logo d-flex align-items-center w-auto font-weight-bold font-size-15" style="color: #1D45B5">UTTARA UNIVERSITY</a>
+                                        </div>
+                                    </div>
+                                    <form class="row g-3 form-prevent" method="POST" action="https://erp.uttara.ac.bd/auth/c7467a48e49711f250396d0832eb05dbc51487b5ee5948ee87eadb317d73c057">
+                                        <input type="hidden" name="_token" value="lGpiiIEaUMYb6riL0I3dxMlhqjir5oPugo1GIZYd">                                        <!-- Hidden Route Security Hash (Hidden from URL) -->
+                                        <input type="hidden" name="payload" value="eyJpdiI6ImRKQTI2Y04zZllua3V0cXdOdjMrZHc9PSIsInZhbHVlIjoiVWRqc0JJc0FVSzlBYndnR3BBaG9LVDBiSUhPMkxqTkFZT1dnSU1WTmZPYTBuVmg3dWtqdzVyTDRxS1FwbDdVU3JjRFV1SHJNNHRucnpRejBZNkg5bUd0TU50Rjk3NGZJaERuZXNiUU1TV2RENW9KeFdXNEV5dW9LRVoxRlZ1dkozOXVTMlhzbVNxaCtUb1NkcE8ybDQ5WXJZbVJhTWxOWm5nWFdOT1dUTUdqNHZlWVRJMGU3b2hYYkdBbjFwWkhsdDlVSldSV2FLdGRIVWluL0w3K0prV0FIbW12WFZsS05DaG5BYWdIMHorNElHdWVRQnN3OTFiVFo2V05QUGJ6ZzJhbzlkdHFoSXpiWllmWHpjTHB6SUxMcVhqTDRPNGVpeDFtbURwSXZDQnVWS2FIM1Z4bGxTVmlJR0w2SGdJbzdZV0U4TGRlMmJLRDlXM3RBbllDUW1PYUROTTE2b3M5RTd0Z2FGdzNZOVJrPSIsIm1hYyI6ImE2NGYyNWFjMDI5OWNkZDYyYjA5NmNmZGEyMWY0NWFhZWNkZGQwMTViOGZiNjNkODc4M2I5NjNjNGRiN2M2NGIiLCJ0YWciOiIifQ==">
+
+                                        <div class="d-flex justify-content-center">
+                                            <p class="font-weight-bold base-color font-size-11"><i class="bi bi-info-circle-fill"></i> Sign in with your organizational ID number</p>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="form-floating">
+                                                <input type="text" class="form-control" id="username" name="username" value="" placeholder="Enter User ID" required="">
+                                                <label for="username">ID Number</label>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="form-floating position-relative">
+                                                <input type="password" class="form-control pe-5" id="password" name="password" value="" placeholder="Enter Password" required="">
+                                                <label for="password">Password</label>
+                                                <button type="button" class="btn border-0 position-absolute end-0 top-50 translate-middle-y me-2 toggle-password" data-target="password" style="z-index: 5;">
+                                                    <i class="bi bi-eye-slash" id="password_icon"></i>
+                                                </button>
+                                            </div>
+                                            <div id="password_error" class="text-danger small mt-1" style="display: none;"></div>
+                                        </div>
+
+                                        <!-- Arithmetic CAPTCHA Field -->
+
+                                      
+
+
+                                        <!-- Arithmetic CAPTCHA Field -->
+
+                                        <div class="col-12">
+                                            <div class="row align-items-center g-2">
+                                                <div class="col-6">
+                                                    <div class="p-2 border rounded text-center bg-light font-weight-bold user-select-none h-100 d-flex align-items-center justify-content-center position-relative" style="min-height: 60px;">
+
+                                                        <canvas id="captcha_canvas" width="140" height="45" style="vertical-align: middle;"></canvas>
+
+                                                        <button type="button" id="refresh_captcha" class="btn btn-sm btn-link position-absolute end-0 me-1 text-decoration-none text-dark" title="Refresh CAPTCHA">
+                                                            ↻
+                                                        </button>
+                                                    </div>
+                                                </div>
+
+                                                <div class="col-6">
+                                                    <div class="form-floating position-relative">
+                                                        <input type="text" style="font-size: 1rem;" class="form-control" id="captcha_input" name="captcha" placeholder="Answer" required="" autocomplete="off" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');">
+                                                        <label for="captcha_input">Answer</label>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="col-12">
+                                            <button class="btn btn-primary w-100 form-prevent-multiple-submit" type="submit" style="background: #1D45B5;border: 1px solid #1D45B5">SIGN IN</button>
+                                        </div>
+                                        <div class="col-12 text-center">
+                                            <p class="small mb-0"><a href="https://erp.uttara.ac.bd/forget/password" class="font-weight-bold">Forget password</a></p>
+                                        </div>
+                                    </form>
+
+                                    <div class="col-md-12 text-center">
+                                        <p class="small">
+                                            Visit Uttara University <a href="https://uttara.ac.bd/"><span class="font-weight-bold base-color">Official Website</span></a>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="https://erp.uttara.ac.bd/temp/assets/js/jquery.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/main.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/toastr.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/select2.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/custom.js"></script>
+
+<script type="text/javascript">
+    $('.form-select').each(function() {
+        $(this).select2({
+            dropdownParent: $(this).parent()
+        });
+    });
+</script>
+<script>
+    $(document).ready(function() {
+        $('.modal').appendTo("body");
+    });
+</script>
+<script type="text/javascript">
+    (function() {
+        $('.form-prevent').on('submit', function() {
+            $('.form-prevent-multiple-submit').attr('disabled', 'true');
+            $('.form-prevent-multiple-submit').html('Processing...');
+        });
+    })();
+</script>
+<script>
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function(tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+</script>
+ 
+    <script>
+    
+    
+    
+        
+    </script>
+    <script>
+        document.querySelectorAll('.toggle-password').forEach(button => {
+            button.addEventListener('click', function() {
+                const targetId = this.getAttribute('data-target');
+                const input = document.getElementById(targetId);
+                const icon = this.querySelector('i');
+
+                if (input.type === 'password') {
+                    input.type = 'text';
+                    icon.classList.remove('bi-eye-slash');
+                    icon.classList.add('bi-eye');
+                } else {
+                    input.type = 'password';
+                    icon.classList.remove('bi-eye');
+                    icon.classList.add('bi-eye-slash');
+                }
+            });
+        });
+    </script>
+
+    <!-- CAPTCHA SCRIPT -->
+    
+
+    <!--  -->
+    
+
+
+
+    
+
+
+
+</body></html>

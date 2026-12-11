@@ -1,0 +1,599 @@
+<!DOCTYPE html><html lang="en"><head>
+        <meta charset="utf-8">
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <title>Alumni Registration</title>
+        <link href="https://erp.uttara.ac.bd/temp/assets/img/favicon.png" rel="icon">
+<link href="https://erp.uttara.ac.bd/temp/assets/img/apple-touch-icon.svg" rel="apple-touch-icon">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/bootstrap-icons.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/style.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/custom.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/toastr.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://erp.uttara.ac.bd/temp/assets/css/select2.min.css">
+<meta name="csrf-token" content="UP7vLuTLCcbmNnuLQrrQDW31b8D1YpFJiuQClmUy">
+<meta name="robots" content="noindex, nofollow">
+<style>
+    .blink {
+        animation: blinker 3.5s linear infinite;
+        color: maroon;
+        font-family: sans-serif;
+    }
+    @keyframes blinker {
+        50% {
+            opacity: 0;
+        }
+    }
+    .card-header{
+        padding: 5px 5px !important;
+        border-radius: 0px;
+    }
+    .bg-secondary{
+        background: #E3E5EC !important;
+    }
+    .card-header:first-child{
+        border-radius: 0px;
+    }
+</style>
+        <style>
+            .select2-container .select2-selection--single .select2-selection__rendered {
+                white-space: normal !important;
+            }
+        </style>
+    </head>
+
+    <body>
+        <main>
+            <div class="container">
+                <section class="d-flex flex-column align-items-center justify-content-center">
+                    <div class="container">
+                        <div class="row justify-content-center">
+                            <div class="col-md-9 d-flex flex-column align-items-center justify-content-center">
+                                <div class="card" style="margin-bottom: 0px;">
+                                    <div class="card-body">
+                                        <div class="mt-4">
+                                            <div class="d-flex justify-content-center mb-2">
+                                                <img src="https://erp.uttara.ac.bd/temp/assets/img/uu_brand_logo.png" style="height: 80px" alt="logo">
+                                            </div>
+                                            <div class="row justify-content-center text-center">
+                                                <div class="col-auto">
+                                                    <a target="_blank" href="https://uttara.ac.bd" class="mx-1 text-dark" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Official Webiste"><i class="bi bi-globe"></i></a>
+                                                    <a target="_blank" href="https://www.facebook.com/groups/uualumniassociation" class="mx-1 text-dark" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Facebook Page"><i class="bi bi-facebook"></i></a>
+                                                    <a href="#" class="mx-1 text-dark copy-btn" data-copy="alumni@uttara.ac.bd" data-bs-toggle="tooltip" data-bs-placement="bottom" title="alumni@uttara.ac.bd" aria-label="Copy email"> <i class="bi bi-envelope-fill"></i> </a>
+                                                    <a href="#" class="mx-1 text-dark copy-btn" data-copy="01872607359" data-bs-toggle="tooltip" data-bs-placement="bottom" title="01872607359" aria-label="Copy phone"> <i class="bi bi-phone-fill"></i> </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <h4 class="font-weight-bold text-center mb-2">Alumni Registration</h4>
+                                                                                <form class="row mt-2 g-3 form-prevent" method="POST" action="https://erp.uttara.ac.bd/store/alumni-registration" enctype="multipart/form-data">
+                                            <input type="hidden" name="_token" value="UP7vLuTLCcbmNnuLQrrQDW31b8D1YpFJiuQClmUy">                                            <div class="card">
+                                                <div class="card-header bg-secondary">Basic Information</div>
+                                                <div class="card-body">
+                                                    <div class="row mt-3">
+                                                        <div class="col-md-6">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Student ID <span class="required-mask">*</span></label>
+                                                                <input type="text" minlength="10" maxlength="12" class="form-control uppercase" name="student_id" value="" required="">
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Full Name <span class="required-mask">*</span></label>
+                                                                <input type="text" maxlength="255" class="form-control uppercase" name="full_name" value="" required="">
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Department <span class="required-mask">*</span></label>
+                                                                <select class="form-select" style="width: 100% !important;white-space: normal !important" name="department_id" id="department_option" onchange="javascript:get_admission_program(this.value)" required="">
+                                                                    <option value="">-- Select --</option>
+                                                                                                                                        <option value="4">Department of Business Administration</option>
+                                                                                                                                        <option value="5">Department of Bangla</option>
+                                                                                                                                        <option value="6">Department of Civil Engineering</option>
+                                                                                                                                        <option value="8">Department of Computer Science and Engineering</option>
+                                                                                                                                        <option value="9">Department of Education</option>
+                                                                                                                                        <option value="10">Department of Electrical and Electronic Engineering</option>
+                                                                                                                                        <option value="11">Department of English</option>
+                                                                                                                                        <option value="12">Department of Environmental Engineering and Science</option>
+                                                                                                                                        <option value="13">Department of Fashion Design and Technology</option>
+                                                                                                                                        <option value="14">Department of Islamic Studies</option>
+                                                                                                                                        <option value="16">Department of Law</option>
+                                                                                                                                        <option value="18">Department of Mathematics</option>
+                                                                                                                                        <option value="19">Department of Physical Education</option>
+                                                                                                                                        <option value="20">Department of Physics</option>
+                                                                                                                                        <option value="23">Department of Textile Engineering</option>
+                                                                                                                                    </select>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Program <span class="required-mask">*</span></label>
+                                                                <select class="form-select" name="program_id" id="program_option" onchange="javascript:get_alumni_batch(this.value);" required="">
+                                                                    <option value="">-- Select --</option>
+                                                                                                                                    </select>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Batch <span class="required-mask">*</span></label>
+                                                                <select class="form-select" name="batch_id" required="">
+                                                                    <option value="">-- Select --</option>
+                                                                                                                                        <option value="1">Batch 1</option>
+                                                                                                                                        <option value="2">Batch 2</option>
+                                                                                                                                        <option value="3">Batch 3</option>
+                                                                                                                                        <option value="4">Batch 4</option>
+                                                                                                                                        <option value="5">Batch 5</option>
+                                                                                                                                        <option value="6">Batch 6</option>
+                                                                                                                                        <option value="7">Batch 7</option>
+                                                                                                                                        <option value="8">Batch 8</option>
+                                                                                                                                        <option value="9">Batch 9</option>
+                                                                                                                                        <option value="10">Batch 10</option>
+                                                                                                                                        <option value="11">Batch 11</option>
+                                                                                                                                        <option value="12">Batch 12</option>
+                                                                                                                                        <option value="13">Batch 13</option>
+                                                                                                                                        <option value="14">Batch 14</option>
+                                                                                                                                        <option value="15">Batch 15</option>
+                                                                                                                                        <option value="16">Batch 16</option>
+                                                                                                                                        <option value="17">Batch 17</option>
+                                                                                                                                        <option value="18">Batch 18</option>
+                                                                                                                                        <option value="19">Batch 19</option>
+                                                                                                                                        <option value="20">Batch 20</option>
+                                                                                                                                        <option value="21">Batch 21</option>
+                                                                                                                                        <option value="22">Batch 22</option>
+                                                                                                                                        <option value="23">Batch 23</option>
+                                                                                                                                        <option value="24">Batch 24</option>
+                                                                                                                                        <option value="25">Batch 25</option>
+                                                                                                                                        <option value="26">Batch 26</option>
+                                                                                                                                        <option value="27">Batch 27</option>
+                                                                                                                                        <option value="28">Batch 28</option>
+                                                                                                                                        <option value="29">Batch 29</option>
+                                                                                                                                        <option value="30">Batch 30</option>
+                                                                                                                                        <option value="31">Batch 31</option>
+                                                                                                                                        <option value="32">Batch 32</option>
+                                                                                                                                        <option value="33">Batch 33</option>
+                                                                                                                                        <option value="34">Batch 34</option>
+                                                                                                                                        <option value="35">Batch 35</option>
+                                                                                                                                        <option value="36">Batch 36</option>
+                                                                                                                                        <option value="37">Batch 37</option>
+                                                                                                                                        <option value="38">Batch 38</option>
+                                                                                                                                        <option value="39">Batch 39</option>
+                                                                                                                                        <option value="40">Batch 40</option>
+                                                                                                                                        <option value="41">Batch 41</option>
+                                                                                                                                        <option value="42">Batch 42</option>
+                                                                                                                                        <option value="43">Batch 43</option>
+                                                                                                                                        <option value="44">Batch 44</option>
+                                                                                                                                        <option value="45">Batch 45</option>
+                                                                                                                                        <option value="46">Batch 46</option>
+                                                                                                                                        <option value="47">Batch 47</option>
+                                                                                                                                        <option value="48">Batch 48</option>
+                                                                                                                                        <option value="49">Batch 49</option>
+                                                                                                                                        <option value="50">Batch 50</option>
+                                                                                                                                        <option value="51">Batch 51</option>
+                                                                                                                                        <option value="52">Batch 52</option>
+                                                                                                                                        <option value="53">Batch 53</option>
+                                                                                                                                        <option value="54">Batch 54</option>
+                                                                                                                                        <option value="55">Batch 55</option>
+                                                                                                                                        <option value="56">Batch 56</option>
+                                                                                                                                        <option value="57">Batch 57</option>
+                                                                                                                                        <option value="58">Batch 58</option>
+                                                                                                                                        <option value="59">Batch 59</option>
+                                                                                                                                        <option value="60">Batch 60</option>
+                                                                                                                                        <option value="61">Batch 61</option>
+                                                                                                                                        <option value="62">Batch 62</option>
+                                                                                                                                        <option value="63">Batch 63</option>
+                                                                                                                                        <option value="64">Batch 64</option>
+                                                                                                                                        <option value="65">Batch 65</option>
+                                                                                                                                        <option value="66">Batch 66</option>
+                                                                                                                                        <option value="67">Batch 67</option>
+                                                                                                                                        <option value="68">Batch 68</option>
+                                                                                                                                        <option value="69">Batch 69</option>
+                                                                                                                                        <option value="70">Batch 70</option>
+                                                                                                                                        <option value="71">Batch 71</option>
+                                                                                                                                        <option value="72">Batch 72</option>
+                                                                                                                                        <option value="73">Batch 73</option>
+                                                                                                                                        <option value="74">Batch 74</option>
+                                                                                                                                        <option value="75">Batch 75</option>
+                                                                                                                                        <option value="76">Batch 76</option>
+                                                                                                                                        <option value="77">Batch 77</option>
+                                                                                                                                        <option value="78">Batch 78</option>
+                                                                                                                                        <option value="79">Batch 79</option>
+                                                                                                                                        <option value="80">Batch 80</option>
+                                                                                                                                        <option value="81">Batch 81</option>
+                                                                                                                                        <option value="82">Batch 82</option>
+                                                                                                                                        <option value="83">Batch 83</option>
+                                                                                                                                        <option value="84">Batch 84</option>
+                                                                                                                                        <option value="85">Batch 85</option>
+                                                                                                                                        <option value="86">Batch 86</option>
+                                                                                                                                        <option value="87">Batch 87</option>
+                                                                                                                                        <option value="88">Batch 88</option>
+                                                                                                                                        <option value="89">Batch 89</option>
+                                                                                                                                        <option value="90">Batch 90</option>
+                                                                                                                                        <option value="91">Batch 91</option>
+                                                                                                                                        <option value="92">Batch 92</option>
+                                                                                                                                        <option value="93">Batch 93</option>
+                                                                                                                                        <option value="94">Batch 94</option>
+                                                                                                                                        <option value="95">Batch 95</option>
+                                                                                                                                        <option value="96">Batch 96</option>
+                                                                                                                                        <option value="97">Batch 97</option>
+                                                                                                                                        <option value="98">Batch 98</option>
+                                                                                                                                        <option value="99">Batch 99</option>
+                                                                                                                                        <option value="100">Batch 100</option>
+                                                                                                                                    </select>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Contact No <span class="required-mask">*</span></label>
+                                                                <input type="text" maxlength="11" class="form-control" name="contact_no" value="" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');" required="">
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Alt. Contact No</label>
+                                                                <input type="text" maxlength="11" class="form-control" name="alt_contact_no" value="" oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..*)\./g, '$1');" requialt_contact_nored="">
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Date of Birth <span class="required-mask">*</span></label>
+                                                                <input type="date" class="form-control" name="dob" value="" required="">
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Personal Email <span class="required-mask">*</span></label>
+                                                                <input type="email" maxlength="255" class="form-control" name="email_address" value="" required="">
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Passing Year <span class="required-mask">*</span></label>
+                                                                <select class="form-select" name="passing_year" required="">
+                                                                    <option>-- Select --</option>
+                                                                                                                                        <option value="2026">2026</option>
+                                                                                                                                        <option value="2025">2025</option>
+                                                                                                                                        <option value="2024">2024</option>
+                                                                                                                                        <option value="2023">2023</option>
+                                                                                                                                        <option value="2022">2022</option>
+                                                                                                                                        <option value="2021">2021</option>
+                                                                                                                                        <option value="2020">2020</option>
+                                                                                                                                        <option value="2019">2019</option>
+                                                                                                                                        <option value="2018">2018</option>
+                                                                                                                                        <option value="2017">2017</option>
+                                                                                                                                        <option value="2016">2016</option>
+                                                                                                                                        <option value="2015">2015</option>
+                                                                                                                                        <option value="2014">2014</option>
+                                                                                                                                        <option value="2013">2013</option>
+                                                                                                                                        <option value="2012">2012</option>
+                                                                                                                                        <option value="2011">2011</option>
+                                                                                                                                        <option value="2010">2010</option>
+                                                                                                                                        <option value="2009">2009</option>
+                                                                                                                                        <option value="2008">2008</option>
+                                                                                                                                        <option value="2007">2007</option>
+                                                                                                                                        <option value="2006">2006</option>
+                                                                                                                                        <option value="2005">2005</option>
+                                                                                                                                        <option value="2004">2004</option>
+                                                                                                                                        <option value="2003">2003</option>
+                                                                                                                                    </select>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Home District <span class="required-mask">*</span></label>
+                                                                <select class="form-select" name="district_id" required="">
+                                                                    <option value="">-- Select --</option>
+                                                                                                                                        <option value="38">BAGERHAT</option>
+                                                                                                                                        <option value="58">BANDARBAN</option>
+                                                                                                                                        <option value="64">BARGUNA</option>
+                                                                                                                                        <option value="63">BARISAL</option>
+                                                                                                                                        <option value="62">BHOLA</option>
+                                                                                                                                        <option value="27">BOGRA</option>
+                                                                                                                                        <option value="57">BRAHMANBARIA</option>
+                                                                                                                                        <option value="56">CHANDPUR</option>
+                                                                                                                                        <option value="5">CHAPAI NAWABGANJ</option>
+                                                                                                                                        <option value="4">CHITTAGONG</option>
+                                                                                                                                        <option value="37">CHUADANGA</option>
+                                                                                                                                        <option value="55">COMILLA</option>
+                                                                                                                                        <option value="54">COX'S BAZAR</option>
+                                                                                                                                        <option value="1">DHAKA</option>
+                                                                                                                                        <option value="21">DINAJPUR</option>
+                                                                                                                                        <option value="2">FARIDPUR</option>
+                                                                                                                                        <option value="53">FENI</option>
+                                                                                                                                        <option value="20">GAIBANDHA</option>
+                                                                                                                                        <option value="3">GAZIPUR</option>
+                                                                                                                                        <option value="48">GOPALGANJ</option>
+                                                                                                                                        <option value="13">HABIGANJ</option>
+                                                                                                                                        <option value="7">JAMALPUR</option>
+                                                                                                                                        <option value="36">JASHORE</option>
+                                                                                                                                        <option value="61">JHALOKATI</option>
+                                                                                                                                        <option value="35">JHENAIDAH</option>
+                                                                                                                                        <option value="28">JOYPURHAT</option>
+                                                                                                                                        <option value="52">KHAGRACHHARI</option>
+                                                                                                                                        <option value="34">KHULNA</option>
+                                                                                                                                        <option value="47">KISHOREGANJ</option>
+                                                                                                                                        <option value="19">KURIGRAM</option>
+                                                                                                                                        <option value="33">KUSHTIA</option>
+                                                                                                                                        <option value="18">LALMONIRHAT</option>
+                                                                                                                                        <option value="51">LAXMIPUR</option>
+                                                                                                                                        <option value="46">MADARIPUR</option>
+                                                                                                                                        <option value="32">MAGURA</option>
+                                                                                                                                        <option value="45">MANIKGANJ</option>
+                                                                                                                                        <option value="31">MEHERPUR</option>
+                                                                                                                                        <option value="12">MOULVIBAZAR</option>
+                                                                                                                                        <option value="44">MUNSHIGANJ</option>
+                                                                                                                                        <option value="6">MYMENSINGH</option>
+                                                                                                                                        <option value="26">NAOGAON</option>
+                                                                                                                                        <option value="30">NARAIL</option>
+                                                                                                                                        <option value="43">NARAYANGANJ</option>
+                                                                                                                                        <option value="39">NARSINGDI</option>
+                                                                                                                                        <option value="25">NATORE</option>
+                                                                                                                                        <option value="9">NETROKONA</option>
+                                                                                                                                        <option value="17">NILPHAMARI</option>
+                                                                                                                                        <option value="50">NOAKHALI</option>
+                                                                                                                                        <option value="24">PABNA</option>
+                                                                                                                                        <option value="16">PANCHAGARH</option>
+                                                                                                                                        <option value="60">PATUAKHALI</option>
+                                                                                                                                        <option value="59">PIROJPUR</option>
+                                                                                                                                        <option value="42">RAJBARI</option>
+                                                                                                                                        <option value="22">RAJSHAHI</option>
+                                                                                                                                        <option value="49">RANGAMATI</option>
+                                                                                                                                        <option value="15">RANGPUR</option>
+                                                                                                                                        <option value="29">SATKHIRA</option>
+                                                                                                                                        <option value="41">SHARIATPUR</option>
+                                                                                                                                        <option value="8">SHERPUR</option>
+                                                                                                                                        <option value="23">SIRAJGANJ</option>
+                                                                                                                                        <option value="11">SUNAMGANJ</option>
+                                                                                                                                        <option value="10">SYLHET</option>
+                                                                                                                                        <option value="40">TANGAIL</option>
+                                                                                                                                        <option value="14">THAKURGAON</option>
+                                                                                                                                    </select>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Awards (if any) <span style="font-size: 10px">(max 255 characters)</span></label>
+                                                                <input type="text" maxlength="255" class="form-control uppercase" name="awards" value="">
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-6">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">LinkedIn Link (if any)</label>
+                                                                <input type="url" class="form-control" name="linkedin_link" value="">
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-12">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Comments (if any) <span style="font-size: 10px">(max 255 characters)</span></label>
+                                                                <input type="text" maxlength="255" class="form-control" name="remarks" value="">
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="card">
+                                                <div class="card-header bg-secondary">Latest Working Experience</div>
+                                                <div class="card-body">
+                                                    <div class="row mt-3">
+                                                        <div class="col-md-4">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Occupation <span class="required-mask">*</span></label>
+                                                                <select class="form-select" name="occupation_type_id" required="">
+                                                                    <option value="">-- Select --</option>
+                                                                                                                                        <option value="1">Govt. Job</option>
+                                                                                                                                        <option value="2">Private Job</option>
+                                                                                                                                        <option value="10">Bank Job</option>
+                                                                                                                                        <option value="4">Business</option>
+                                                                                                                                        <option value="5">Teaching</option>
+                                                                                                                                        <option value="6">Lawyer / Legal Profession</option>
+                                                                                                                                        <option value="7">Athlete</option>
+                                                                                                                                        <option value="11">Freelancing</option>
+                                                                                                                                        <option value="9">PhD Student</option>
+                                                                                                                                        <option value="3">Student</option>
+                                                                                                                                        <option value="12">Unemployed</option>
+                                                                                                                                        <option value="8">Others</option>
+                                                                                                                                    </select>
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-4">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Organization Name <span class="required-mask">*</span></label>
+                                                                <input type="text" class="form-control uppercase" maxlength="255" name="organization" value="" required="">
+                                                            </div>
+                                                        </div>
+                                                        <div class="col-md-4">
+                                                            <div class="form-group mb-2">
+                                                                <label class="form-label">Designation / Job Title / Studentship <span class="required-mask">*</span></label>
+                                                                <input type="text" class="form-control uppercase" maxlength="255" name="designation" value="" required="">
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-md-12 text-center">
+                                                <button class="btn btn-primary form-prevent-multiple-submit" type="submit">Register Now</button>
+                                            </div>
+                                        </form>
+                                                                                <div class="row mt-3">
+                                            <div class="col-12 text-center">
+                                                <p class="small mb-0"><i class="bi bi-people-fill"></i> Already have alumni account? <a href="https://erp.uttara.ac.bd/alumni-login" class="font-weight-bold">Login here</a></p>
+                                                <p class="small mb-0"><i class="bi bi-lock-fill"></i> Forgot your password? <a href="https://erp.uttara.ac.bd/alumni-forget-password" class="font-weight-bold">Click here</a></p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div> 
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <script src="https://erp.uttara.ac.bd/temp/assets/js/jquery.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/main.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/toastr.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/select2.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/custom.js"></script>
+
+<script type="text/javascript">
+    $('.form-select').each(function() {
+        $(this).select2({
+            dropdownParent: $(this).parent()
+        });
+    });
+</script>
+<script>
+    $(document).ready(function() {
+        $('.modal').appendTo("body");
+    });
+</script>
+<script type="text/javascript">
+    (function() {
+        $('.form-prevent').on('submit', function() {
+            $('.form-prevent-multiple-submit').attr('disabled', 'true');
+            $('.form-prevent-multiple-submit').html('Processing...');
+        });
+    })();
+</script>
+<script>
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function(tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+</script>
+ 
+        <script>
+    
+    
+    
+        
+    </script>    
+    <script>
+        function get_admission_program(did) {
+            var did = did;
+            if (did !== "") {
+                $.ajaxSetup({
+                    headers: {
+                        'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+                    }
+                });
+                $.ajax({
+                    type: 'GET',
+                    url: '/load/admission-program',
+                    dataType: 'json',
+                    data: {
+                        'did': did
+                    },
+                    success: function (response) {
+                        var obj = response;
+                        if (obj.output === "success") {
+                            console.log(obj.program_list);
+                            $('#program_option').html('');
+                            $('#program_option').html('<option value="">-- Select --</option>');
+                            $('#batch_option').html('<option value="">-- Select --</option>');
+                            $.each(obj.program_list, function (key, Event) {
+                                $('#program_option').append($('<option>', {
+                                    value: Event.id,
+                                    text: Event.name
+                                }));
+                            });
+                        } else {
+                            toastr.options = {
+                                "closeButton": true,
+                                "progressBar": true
+                            }, toastr.error(obj.msg);
+                        }
+                    }
+                });
+            } else {
+                toastr.options = {
+                    "closeButton": true,
+                    "progressBar": true
+                }, toastr.error("Invalid parameter");
+            }
+        }
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Init all bootstrap tooltips
+            const tooltipTriggerList = Array.from(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+            const tooltipList = tooltipTriggerList.map(function (el) {
+                return new bootstrap.Tooltip(el, {
+                    trigger: 'hover focus'
+                }); // keep normal hover behavior
+            });
+
+            // Click handler for copy buttons
+            document.querySelectorAll('.copy-btn').forEach(btn => {
+                btn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const text = btn.getAttribute('data-copy') || '';
+                    if (!text)
+                        return;
+
+                    // Attempt Clipboard API
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(text).then(() => {
+                            showCopiedTooltip(btn);
+                        }).catch(() => {
+                            fallbackCopy(text, btn);
+                        });
+                    } else {
+                        fallbackCopy(text, btn);
+                    }
+                });
+            });
+
+            function fallbackCopy(text, btn) {
+                // fallback for older browsers
+                const input = document.createElement('textarea');
+                input.value = text;
+                input.style.position = 'fixed'; // avoid scrolling to bottom
+                input.style.left = '-9999px';
+                document.body.appendChild(input);
+                input.select();
+                try {
+                    document.execCommand('copy');
+                    showCopiedTooltip(btn);
+                } catch (err) {
+                    console.warn('Copy failed', err);
+                }
+                document.body.removeChild(input);
+            }
+
+            function showCopiedTooltip(btn) {
+                // get bootstrap tooltip instance
+                let instance = bootstrap.Tooltip.getInstance(btn);
+                const original = btn.getAttribute('data-bs-original-title') || btn.getAttribute('title') || '';
+
+                // If no instance (shouldn't happen), create one
+                if (!instance) {
+                    instance = new bootstrap.Tooltip(btn);
+                }
+
+                // change content to "Copied!" and show
+                // Bootstrap 5 supports setContent
+                try {
+                    instance.setContent({
+                        '.tooltip-inner': 'Copied!'
+                    });
+                } catch (e) {
+                    // older bootstrap may require changing title attribute
+                    btn.setAttribute('data-bs-original-title', 'Copied!');
+                }
+                instance.show();
+
+                // restore original after short delay
+                setTimeout(() => {
+                    try {
+                        instance.setContent({
+                            '.tooltip-inner': original
+                        });
+                    } catch (e) {
+                        btn.setAttribute('data-bs-original-title', original);
+                    }
+                }, 1200);
+            }
+        });
+    </script>
+
+</body></html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Result Archive</title>
+    <link href="https://erp.uttara.ac.bd/temp/assets/img/favicon.png" rel="icon">
+<link href="https://erp.uttara.ac.bd/temp/assets/img/apple-touch-icon.svg" rel="apple-touch-icon">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/bootstrap-icons.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/style.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/custom.css" rel="stylesheet">
+<link href="https://erp.uttara.ac.bd/temp/assets/css/toastr.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="https://erp.uttara.ac.bd/temp/assets/css/select2.min.css">
+<meta name="csrf-token" content="ZtiHMyXol01ZbbLk0r5auunjm3ZHqHmJECSLBQ6C">
+<meta name="robots" content="noindex, nofollow">
+<style>
+    .blink {
+        animation: blinker 3.5s linear infinite;
+        color: maroon;
+        font-family: sans-serif;
+    }
+    @keyframes blinker {
+        50% {
+            opacity: 0;
+        }
+    }
+    .card-header{
+        padding: 5px 5px !important;
+        border-radius: 0px;
+    }
+    .bg-secondary{
+        background: #E3E5EC !important;
+    }
+    .card-header:first-child{
+        border-radius: 0px;
+    }
+</style>
+</head>
+
+<body>
+    <main>
+        <div class="container bg-light">
+            <section class="d-flex flex-column align-items-center justify-content-center">
+                <div class="container">
+                    <div class="row justify-content-center">
+                        <div class="col-md-8">
+                            <div class="card" style="margin-bottom: 0px;">
+                                <div class="card-body">
+                                    <div class="mt-4">
+                                        <div class="d-flex justify-content-center mb-2">
+                                            <img src="https://erp.uttara.ac.bd/temp/assets/img/uu_brand_logo.png" style="height: 80px" alt="logo">
+                                        </div>
+                                        <div class="row justify-content-center text-center">
+                                            <div class="col-auto">
+                                                <a target="_blank" href="https://uttara.ac.bd" class="mx-1 text-dark" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Official Webiste"><i class="bi bi-globe"></i></a>
+                                                <a target="_blank" href="https://www.facebook.com/UttaraUniversity" class="mx-1 text-dark" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-original-title="Facebook Page"><i class="bi bi-facebook"></i></a>
+                                                <a href="#" class="mx-1 text-dark copy-btn" data-copy="coe@uttarauniversity.edu.bd" data-bs-toggle="tooltip" data-bs-placement="bottom" title="coe@uttarauniversity.edu.bd" aria-label="Copy email"> <i class="bi bi-envelope-fill"></i> </a>
+                                                <a href="#" class="mx-1 text-dark copy-btn" data-copy="+8801748290017" data-bs-toggle="tooltip" data-bs-placement="bottom" title="+8801748290017" aria-label="Copy phone"> <i class="bi bi-phone-fill"></i> </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <h4 class="font-weight-bold text-center">Result Archive</h4>
+
+                                    <div class="card">
+                                        <div class="card-header bg-secondary">Student ID / Registration No <span class="required-mask">*</span></div>
+                                        <div class="card-body">
+                                            <form class="row mt-1 g-3" method="GET" action="https://erp.uttara.ac.bd/result-archive">
+                                                <input type="hidden" name="_token" value="ZtiHMyXol01ZbbLk0r5auunjm3ZHqHmJECSLBQ6C">                                                <div class="col-md-10">
+                                                    <input type="text" maxlength="15" class="form-control" placeholder="Enter Your Input" name="qsid" value="" required="">
+                                                </div>
+                                                <div class="col-md-2">
+                                                    <button class="btn btn-primary">Search</button>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="https://erp.uttara.ac.bd/temp/assets/js/jquery.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/bootstrap.bundle.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/main.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/toastr.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/select2.min.js"></script>
+<script src="https://erp.uttara.ac.bd/temp/assets/js/custom.js"></script>
+
+<script type="text/javascript">
+    $('.form-select').each(function() {
+        $(this).select2({
+            dropdownParent: $(this).parent()
+        });
+    });
+</script>
+<script>
+    $(document).ready(function() {
+        $('.modal').appendTo("body");
+    });
+</script>
+<script type="text/javascript">
+    (function() {
+        $('.form-prevent').on('submit', function() {
+            $('.form-prevent-multiple-submit').attr('disabled', 'true');
+            $('.form-prevent-multiple-submit').html('Processing...');
+        });
+    })();
+</script>
+<script>
+    var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+    var tooltipList = tooltipTriggerList.map(function(tooltipTriggerEl) {
+        return new bootstrap.Tooltip(tooltipTriggerEl)
+    })
+</script>
+ 
+    <script>
+    
+    
+    
+        
+    </script>
+
+</body></html>
