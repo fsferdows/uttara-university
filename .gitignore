@@ -1,6 +1,7 @@
 node_modules/
 erp/node_modules/
 .vercel
+erp/.vercel
 .DS_Store
 .env
 .env.*

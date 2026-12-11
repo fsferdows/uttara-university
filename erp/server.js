@@ -19,7 +19,9 @@ export function createApp() {
   app.use(express.json({ limit: '2mb' }));
   app.use(express.urlencoded({ extended: true, limit: '2mb' }));
 
-  app.use(express.static(PUBLIC_DIR, { maxAge: '1d' }));
+  if (!process.env.VERCEL) {
+    app.use(express.static(PUBLIC_DIR, { maxAge: '1d' }));
+  }
   app.use(attachUser);
 
   app.use(createPublicRouter());
@@ -53,11 +55,13 @@ export function createApp() {
   return app;
 }
 
+const defaultApp = createApp();
+export default defaultApp;
+
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isMain) {
   const PORT = Number(process.env.PORT) || 3001;
-  const app = createApp();
-  app.listen(PORT, '127.0.0.1', () => {
+  defaultApp.listen(PORT, '127.0.0.1', () => {
     console.log(`Uttara University MYUU ERP running at http://127.0.0.1:${PORT}/`);
   });
 }

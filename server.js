@@ -21,6 +21,9 @@ const DATA_DIR = path.join(__dirname, 'data');
 const PAGES_DIR = path.join(DATA_DIR, 'pages');
 const PUBLIC_DIR = path.join(__dirname, 'public');
 const ORIGIN = 'https://www.uttara.ac.bd';
+const ERP_PUBLIC_URL = (
+  process.env.ERP_PUBLIC_URL || (process.env.VERCEL ? 'https://uttara-university-erp.vercel.app' : 'http://127.0.0.1:3001')
+).replace(/\/+$/, '');
 
 function loadJsonSync(filePath, fallback) {
   try {
@@ -57,6 +60,19 @@ export function createApp() {
   app.use(compression());
   app.use(express.json({ limit: '2mb' }));
   app.use(express.urlencoded({ extended: true, limit: '2mb' }));
+
+  if (ERP_PUBLIC_URL !== 'http://127.0.0.1:3001') {
+    app.use((_req, res, next) => {
+      const origSend = res.send.bind(res);
+      res.send = (body) => {
+        if (typeof body === 'string' && body.includes('http://127.0.0.1:3001')) {
+          return origSend(body.replaceAll('http://127.0.0.1:3001', ERP_PUBLIC_URL));
+        }
+        return origSend(body);
+      };
+      next();
+    });
+  }
 
   const pageIndex = loadJsonSync(path.join(DATA_DIR, 'page-index.json'), {});
   const pagesMeta = loadJsonSync(path.join(DATA_DIR, 'pages-meta.json'), []);
@@ -281,6 +297,13 @@ export function createApp() {
       return serveNewsEvents(title, posts.filter(filterFn), `/category/${catSlug}`, req.params.page || 1, res);
     }
     return serveArchive(title, filterFn, `/category/${catSlug}`, req.params.page || 1, res);
+  });
+
+  // ERP shortcut & proxy redirect
+  app.get(['/erp', '/erp/*'], (req, res) => {
+    const tail = req.path.replace(/^\/erp\/?/, '/');
+    const qs = req.originalUrl.includes('?') ? req.originalUrl.slice(req.originalUrl.indexOf('?')) : '';
+    return res.redirect(302, `${ERP_PUBLIC_URL}${tail}${qs}`);
   });
 
   // 6. All captured WordPress pages + posts + CPTs + category slug fallback + 404

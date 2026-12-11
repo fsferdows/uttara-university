@@ -40,7 +40,9 @@ import {
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const RAW_DIR = path.resolve(__dirname, '../data/raw-pages');
-const MAIN_SITE_URL = process.env.MAIN_SITE_URL || 'http://127.0.0.1:3000/';
+const MAIN_SITE_URL =
+  process.env.MAIN_SITE_URL ||
+  (process.env.VERCEL ? 'https://uttara-university-three.vercel.app/' : 'http://127.0.0.1:3000/');
 
 function escapeHtml(str) {
   if (str === null || str === undefined) return '';

@@ -1,0 +1,8 @@
+.DS_Store
+scripts
+README.md
+data/erp-db.json
+data/erp.sqlite-wal
+data/erp.sqlite-shm
+data/erp.sqlite-journal
+data/erp-verify-test.sqlite*

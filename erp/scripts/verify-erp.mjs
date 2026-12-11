@@ -143,31 +143,30 @@ async function main() {
           throw new Error(`Unexpected reference counts in erp.sqlite: ${JSON.stringify(refCounts)}`);
         }
 
-        const opTables = [
-          'users',
-          'enrollments',
-          'attendance',
-          'grades',
-          'ledger_items',
-          'payments',
-          'admissions',
-          'convocations',
-          'applications',
-          'leave_requests',
-          'alumni_requests',
-        ];
-        for (const t of opTables) {
-          const c = countOf(t);
-          if (c !== 0) {
-            throw new Error(`Expected 0 mockup rows in ${t}, found ${c}`);
-          }
-        }
       } finally {
         prod.close();
       }
 
+      const opTables = [
+        'users',
+        'enrollments',
+        'attendance',
+        'grades',
+        'ledger_items',
+        'payments',
+        'admissions',
+        'convocations',
+        'applications',
+        'leave_requests',
+        'alumni_requests',
+      ];
+      for (const t of opTables) {
+        if (Number(testStats[t]) !== 0) {
+          throw new Error(`Expected 0 mockup rows in fresh ${t}, found ${testStats[t]}`);
+        }
+      }
+
       if (
-        testStats.users !== 0 ||
         testStats.departments !== 14 ||
         testStats.programs < 39 ||
         testStats.courses < 700

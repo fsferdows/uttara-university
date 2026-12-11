@@ -317,35 +317,51 @@ function syncReferenceData(db) {
       }
     }
 
-    // Optional env admin bootstrap (no hardcoded fake users)
-    if (process.env.ERP_ADMIN_ID && process.env.ERP_ADMIN_PASSWORD) {
-      const adminId = String(process.env.ERP_ADMIN_ID).trim();
-      const exists = db.prepare('SELECT id FROM users WHERE id = ?').get(adminId);
-      if (!exists) {
-        db.prepare(
-          `INSERT INTO users (id, role, name, designation, email, department_id, program_id, status, password_hash, created_at)
-           VALUES (?, 'admin', ?, 'System Administrator', ?, NULL, NULL, 'active', ?, ?)`
-        ).run(
-          adminId,
-          String(process.env.ERP_ADMIN_NAME || 'ERP Administrator').trim(),
-          String(process.env.ERP_ADMIN_EMAIL || 'admin@uttarauniversity.edu.bd').trim(),
-          hashPwLocal(process.env.ERP_ADMIN_PASSWORD),
-          new Date().toISOString()
-        );
-      }
-    }
+    bootstrapEnvAdmin(db);
   });
 }
 
-export function initDb(customPath = process.env.ERP_DB_PATH || DEFAULT_DB_PATH) {
+function bootstrapEnvAdmin(db) {
+  if (!process.env.ERP_ADMIN_ID || !process.env.ERP_ADMIN_PASSWORD) return;
+  const adminId = String(process.env.ERP_ADMIN_ID).trim();
+  const exists = db.prepare('SELECT id FROM users WHERE id = ?').get(adminId);
+  if (!exists) {
+    db.prepare(
+      `INSERT INTO users (id, role, name, designation, email, department_id, program_id, status, password_hash, created_at)
+       VALUES (?, 'admin', ?, 'System Administrator', ?, NULL, NULL, 'active', ?, ?)`
+    ).run(
+      adminId,
+      String(process.env.ERP_ADMIN_NAME || 'ERP Administrator').trim(),
+      String(process.env.ERP_ADMIN_EMAIL || 'admin@uttarauniversity.edu.bd').trim(),
+      hashPwLocal(process.env.ERP_ADMIN_PASSWORD),
+      new Date().toISOString()
+    );
+  }
+}
+
+export function initDb(customPath = null) {
   if (dbConn) return dbConn;
-  fs.mkdirSync(path.dirname(customPath), { recursive: true });
-  dbConn = new DatabaseSync(customPath);
+  const isVercel = Boolean(process.env.VERCEL);
+  const resolvedCustom = customPath || process.env.ERP_DB_PATH || '';
+  const targetPath = resolvedCustom || (isVercel ? '/tmp/erp.sqlite' : DEFAULT_DB_PATH);
+
+  fs.mkdirSync(path.dirname(targetPath), { recursive: true });
+  if (isVercel && !resolvedCustom && !fs.existsSync(targetPath) && fs.existsSync(DEFAULT_DB_PATH)) {
+    fs.copyFileSync(DEFAULT_DB_PATH, targetPath);
+  }
+
+  dbConn = new DatabaseSync(targetPath);
   dbConn.exec('PRAGMA journal_mode = WAL;');
   dbConn.exec('PRAGMA foreign_keys = ON;');
   const ddl = fs.readFileSync(SCHEMA_PATH, 'utf8');
   dbConn.exec(ddl);
-  syncReferenceData(dbConn);
+
+  const deptCount = Number(dbConn.prepare('SELECT COUNT(*) AS c FROM departments').get().c);
+  if (isVercel && deptCount > 0) {
+    bootstrapEnvAdmin(dbConn);
+  } else {
+    syncReferenceData(dbConn);
+  }
   return dbConn;
 }
 
