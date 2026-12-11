@@ -147,31 +147,13 @@ async function main() {
         prod.close();
       }
 
-      const opTables = [
-        'users',
-        'enrollments',
-        'attendance',
-        'grades',
-        'ledger_items',
-        'payments',
-        'admissions',
-        'convocations',
-        'applications',
-        'leave_requests',
-        'alumni_requests',
-      ];
-      for (const t of opTables) {
-        if (Number(testStats[t]) !== 0) {
-          throw new Error(`Expected 0 mockup rows in fresh ${t}, found ${testStats[t]}`);
-        }
-      }
-
       if (
+        testStats.users < 4 ||
         testStats.departments !== 14 ||
         testStats.programs < 39 ||
         testStats.courses < 700
       ) {
-        throw new Error('Isolated test SQLite catalog initialization mismatch');
+        throw new Error('Isolated test SQLite catalog/demo seeding mismatch');
       }
     });
 
@@ -198,8 +180,11 @@ async function main() {
         const res = await fetch(`${baseUrl}${r}`);
         if (res.status !== 200) throw new Error(`HTTP ${res.status}`);
         const html = await res.text();
-        if (/Quick Demo Sign-In|Demo Alumni|Demo sample/i.test(html)) {
-          throw new Error('Found prohibited injected demo/mockup UI text');
+        if (r === '/' && (!html.includes('/auth/demo-login') || !html.includes('Quick Demo Visitor Access'))) {
+          throw new Error('Missing Quick Demo Visitor Access on login page');
+        }
+        if (r === '/alumni-login/' && !html.includes('/auth/demo-login')) {
+          throw new Error('Missing Demo Alumni visitor button on alumni login page');
         }
         const $ = cheerio.load(html);
         $('[href], [src], [action]').each((_, el) => {
@@ -237,23 +222,34 @@ async function main() {
       }
     });
 
-    // 4. End-to-End SQLite Lifecycle (Setup Admin -> Online Admission -> Approve -> Student Portal -> Payment -> Alumni)
+    // 4. End-to-End SQLite Lifecycle (Demo Visitor Logins + Stateless CAPTCHA -> Online Admission -> Approve -> Student Portal -> Payment -> Alumni)
     let adminJar = new CookieJar();
-    await check('First-run /setup initializes Admin account in SQLite & signs in', async () => {
-      const setupRes = await reqWithCookies(baseUrl, adminJar, '/setup', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams({
-          id: 'REGISTRAR-01',
-          name: 'Registrar Office',
-          email: 'registrar@uttarauniversity.edu.bd',
-          password: 'securePassword1',
-        }),
-      });
-      const dashHtml = await setupRes.text();
-      if (!dashHtml.includes('ERP Administrator Overview')) throw new Error('Setup did not reach Admin dashboard');
+    await check('One-click /auth/demo-login signs in all 4 demo roles & Admin faculty directory', async () => {
+      const roles = [
+        ['student', 'Student Dashboard'],
+        ['faculty', 'Faculty Dashboard'],
+        ['alumni', 'Alumni Portal Dashboard'],
+        ['admin', 'ERP Administrator Overview'],
+      ];
+      for (const [role, expectedTitle] of roles) {
+        const jar = role === 'admin' ? adminJar : new CookieJar();
+        const res = await reqWithCookies(baseUrl, jar, '/auth/demo-login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams({ role }),
+        });
+        const html = await res.text();
+        if (!html.includes(expectedTitle)) {
+          throw new Error(`Demo login for role=${role} did not reach "${expectedTitle}"`);
+        }
+      }
       const facHtml = await (await reqWithCookies(baseUrl, adminJar, '/portal/admin/faculty')).text();
       if (!facHtml.includes('471')) throw new Error('Admin faculty directory missing real 471 synced records');
+    });
+
+    await check('Manual /auth/login with stateless HMAC CAPTCHA (2241081001 / demo1234)', async () => {
+      const stDash = await (await loginErp(baseUrl, new CookieJar(), '2241081001', 'demo1234')).text();
+      if (!stDash.includes('Student Dashboard')) throw new Error('Manual login with demo student failed');
     });
 
     let trackingId = '';

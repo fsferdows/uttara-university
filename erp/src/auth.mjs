@@ -4,8 +4,32 @@ import { findUserById } from './db.mjs';
 const SESSION_COOKIE = 'myuu_session';
 const SESSION_SECRET = process.env.ERP_SESSION_SECRET || 'uttara-university-myuu-erp-local-secret-2026';
 
-// In-memory captcha store: id -> { answer, equation, expiresAt }
-const captchaStore = new Map();
+export function createCaptcha() {
+  const num1 = Math.floor(Math.random() * 15) + 3;
+  const num2 = Math.floor(Math.random() * 15) + 2;
+  const equation = `${num1}+${num2}=?`;
+  const answer = num1 + num2;
+  const b64 = Buffer.from(JSON.stringify({ answer, exp: Date.now() + 30 * 60 * 1000 }), 'utf8').toString('base64url');
+  const id = `${b64}.${signPayload(b64)}`;
+  return { id, num1, num2, equation, answer };
+}
+
+export function verifyCaptcha(id, userInput) {
+  if (!id || typeof id !== 'string' || !id.includes('.')) return false;
+  const [b64, sig] = id.split('.');
+  const expected = signPayload(b64);
+  const a = Buffer.from(sig);
+  const b = Buffer.from(expected);
+  if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) return false;
+  try {
+    const payload = JSON.parse(Buffer.from(b64, 'base64url').toString('utf8'));
+    if (!payload || typeof payload.exp !== 'number' || Date.now() > payload.exp) return false;
+    const parsed = parseInt(String(userInput || '').trim(), 10);
+    return !Number.isNaN(parsed) && parsed === Number(payload.answer);
+  } catch {
+    return false;
+  }
+}
 
 export function hashPassword(password) {
   const salt = crypto.randomBytes(16).toString('hex');
@@ -22,35 +46,7 @@ export function verifyPassword(password, storedHash) {
   return crypto.timingSafeEqual(keyBuf, derived);
 }
 
-export function createCaptcha() {
-  const now = Date.now();
-  for (const [k, v] of captchaStore.entries()) {
-    if (v.expiresAt < now) captchaStore.delete(k);
-  }
-  const num1 = Math.floor(Math.random() * 15) + 3;
-  const num2 = Math.floor(Math.random() * 15) + 2;
-  const id = crypto.randomBytes(12).toString('hex');
-  const equation = `${num1}+${num2}=?`;
-  const answer = num1 + num2;
-  captchaStore.set(id, { answer, equation, num1, num2, expiresAt: now + 30 * 60 * 1000 });
-  return { id, num1, num2, equation, answer };
-}
 
-export function verifyCaptcha(id, userInput, consume = false) {
-  if (!id) return false;
-  const entry = captchaStore.get(id);
-  if (!entry) return false;
-  if (entry.expiresAt < Date.now()) {
-    captchaStore.delete(id);
-    return false;
-  }
-  const parsed = parseInt(String(userInput || '').trim(), 10);
-  const ok = !Number.isNaN(parsed) && parsed === entry.answer;
-  if (ok && consume) {
-    captchaStore.delete(id);
-  }
-  return ok;
-}
 
 export function parseCookies(req) {
   const header = req.headers?.cookie || '';

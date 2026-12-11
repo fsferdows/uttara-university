@@ -190,6 +190,29 @@ export function createPublicRouter() {
       form.prepend(`<div class="col-12"><div class="alert alert-success py-2 small mb-2">${escapeHtml(String(req.query.msg))}</div></div>`);
     }
 
+    form.after(`
+      <div class="mt-3 pt-3 border-top text-center" id="demo-visitor-panel">
+        <div class="small fw-bold text-primary mb-2">Quick Demo Visitor Access</div>
+        <div class="d-flex justify-content-center gap-2 flex-wrap">
+          <form method="POST" action="/auth/demo-login" class="d-inline">
+            <input type="hidden" name="role" value="student">
+            <button type="submit" class="btn btn-sm btn-outline-primary">Student Demo</button>
+          </form>
+          <form method="POST" action="/auth/demo-login" class="d-inline">
+            <input type="hidden" name="role" value="faculty">
+            <button type="submit" class="btn btn-sm btn-outline-primary">Faculty Demo</button>
+          </form>
+          <form method="POST" action="/auth/demo-login" class="d-inline">
+            <input type="hidden" name="role" value="admin">
+            <button type="submit" class="btn btn-sm btn-outline-primary">Admin Demo</button>
+          </form>
+        </div>
+        <div class="text-muted mt-2" style="font-size:11px;">
+          IDs: <code>2241081001</code> &middot; <code>FAC-CSE-01</code> &middot; <code>admin</code> &nbsp;|&nbsp; Password: <code>demo1234</code>
+        </div>
+      </div>
+    `);
+
     $('body').append(`
       <script>
       (function() {
@@ -378,6 +401,24 @@ export function createPublicRouter() {
       return res.redirect('/?error=' + encodeURIComponent('Invalid ID Number or Password.'));
     }
 
+    setSessionCookie(res, user);
+    return res.redirect('/portal/dashboard');
+  });
+
+  const DEMO_ROLE_IDS = {
+    student: '2241081001',
+    faculty: 'FAC-CSE-01',
+    admin: 'admin',
+    alumni: 'ALM-2024-001',
+  };
+
+  router.post('/auth/demo-login', (req, res) => {
+    const role = String(req.body.role || 'student').trim().toLowerCase();
+    const targetId = DEMO_ROLE_IDS[role];
+    const user = targetId ? findUserById(targetId) : null;
+    if (!user) {
+      return res.redirect('/?error=' + encodeURIComponent('Demo visitor account is unavailable.'));
+    }
     setSessionCookie(res, user);
     return res.redirect('/portal/dashboard');
   });
@@ -1050,6 +1091,15 @@ export function createPublicRouter() {
     if (req.query.msg) {
       form.prepend(`<div class="col-12"><div class="alert alert-success py-2 small">${escapeHtml(String(req.query.msg))}</div></div>`);
     }
+    form.after(`
+      <div class="mt-3 pt-3 border-top text-center" id="demo-alumni-panel">
+        <form method="POST" action="/auth/demo-login">
+          <input type="hidden" name="role" value="alumni">
+          <button type="submit" class="btn btn-sm btn-outline-primary">Visit Demo Alumni Portal (ALM-2024-001)</button>
+        </form>
+        <div class="text-muted mt-1" style="font-size:11px;">Demo ID: <code>ALM-2024-001</code> &middot; Password: <code>demo1234</code></div>
+      </div>
+    `);
     res.type('html').send($.html());
   });
 

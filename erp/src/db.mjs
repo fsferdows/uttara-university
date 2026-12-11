@@ -339,6 +339,76 @@ function bootstrapEnvAdmin(db) {
   }
 }
 
+function seedDemoAccounts(db) {
+  if (process.env.ERP_SKIP_DEMO_SEED === '1') return;
+  const demoPwHash = hashPwLocal('demo1234');
+  const now = new Date().toISOString();
+
+  runTx(db, () => {
+    const insUser = db.prepare(
+      `INSERT OR IGNORE INTO users
+       (id, role, name, designation, email, phone, dob, department_id, program_id, student_id, batch, semester_label, passing_year, organization, waiver_percent, status, password_hash, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'active', ?, ?)`
+    );
+
+    insUser.run('admin', 'admin', 'Demo ERP Administrator', 'System Administrator', 'admin.demo@uttarauniversity.edu.bd', '01700001000', '', null, null, '', '', '', '', 'Uttara University', 0, demoPwHash, now);
+    insUser.run('FAC-CSE-01', 'faculty', 'Dr. Demo Faculty (CSE)', 'Associate Professor', 'faculty.demo@uttarauniversity.edu.bd', '01700001003', '', 8, null, '', '', '', '', 'Uttara University', 0, demoPwHash, now);
+    insUser.run('2241081001', 'student', 'Demo Student (CSE)', '', 'student.demo@uttarauniversity.edu.bd', '01700001001', '2003-05-15', 8, 8, '', '64', 'Spring 2027', '', '', 25, demoPwHash, now);
+    insUser.run('ALM-2024-001', 'alumni', 'Demo Alumni Graduate', 'Software Engineer', 'alumni.demo@uttarauniversity.edu.bd', '01700001002', '1999-08-20', 8, 8, '2201081001', '52', '', '2024', 'Tech Solutions BD', 0, demoPwHash, now);
+
+    const cseCourses = db
+      .prepare('SELECT code, title, credit FROM courses WHERE department_id = 8 ORDER BY id LIMIT 3')
+      .all();
+    const schedules = [
+      ['Sun & Tue 10:00 AM - 11:30 AM', 'Room 402 (Academic Bldg)', '2027-04-20 10:00 AM'],
+      ['Mon & Wed 11:45 AM - 01:15 PM', 'Lab 305 (CSE Lab)', '2027-04-22 10:00 AM'],
+      ['Sun & Tue 02:00 PM - 03:30 PM', 'Room 508 (Academic Bldg)', '2027-04-24 02:00 PM'],
+    ];
+
+    const updCourse = db.prepare(
+      `UPDATE courses
+       SET faculty_id = ?,
+           schedule = CASE WHEN schedule = '' THEN ? ELSE schedule END,
+           room = CASE WHEN room = '' THEN ? ELSE room END,
+           exam_date = CASE WHEN exam_date = '' THEN ? ELSE exam_date END
+       WHERE department_id = 8 AND code = ?`
+    );
+    const insEnroll = db.prepare(
+      `INSERT OR IGNORE INTO enrollments (id, student_id, course_code, semester, status, advisor_id, created_at)
+       VALUES (?, '2241081001', ?, 'Spring 2027', 'approved', 'FAC-CSE-01', ?)`
+    );
+    const insAtt = db.prepare(
+      `INSERT OR IGNORE INTO attendance (id, student_id, course_code, session_date, status)
+       VALUES (?, '2241081001', ?, ?, ?)`
+    );
+    const insGrade = db.prepare(
+      `INSERT OR IGNORE INTO grades
+       (id, student_id, acyear, semid, semester_name, course_code, course_title, credit, quiz, midterm, final, total, letter, gp, published)
+       VALUES (?, '2241081001', '2027', '1', 'Fall 2026', ?, ?, ?, ?, ?, ?, ?, ?, ?, 1)`
+    );
+
+    cseCourses.forEach((c, idx) => {
+      const [sched, room, exam] = schedules[idx % schedules.length];
+      updCourse.run('FAC-CSE-01', sched, room, exam, c.code);
+      insEnroll.run(`ENR-DEMO-${idx + 1}`, c.code, now);
+      insAtt.run(`ATT-DEMO-${idx + 1}-1`, c.code, '2027-02-01', 'present');
+      insAtt.run(`ATT-DEMO-${idx + 1}-2`, c.code, '2027-02-04', 'present');
+      const total = 84 - idx * 5;
+      const { letter, gp } = scoreToGrade(total);
+      insGrade.run(`GRD-DEMO-${idx + 1}`, c.code, c.title, Number(c.credit || 3), 17, 25, total - 42, total, letter, gp);
+    });
+
+    db.prepare(
+      `INSERT OR IGNORE INTO ledger_items (id, student_id, semester, description, amount, type, item_date)
+       VALUES ('LDG-DEMO-1', '2241081001', 'Spring 2027', 'Tuition & Semester Registration Fee (25% Waiver Applied)', 36000, 'charge', '2027-01-15')`
+    ).run();
+    db.prepare(
+      `INSERT OR IGNORE INTO payments (trx_id, student_id, student_name, method, card_name, amount, fee, total_paid, payer, status, paid_at)
+       VALUES ('TRX-DEMO-0001', '2241081001', 'Demo Student (CSE)', 'bKash', 'bKash Wallet', 15000, 0, 15000, '01700001001', 'COMPLETED', '2027-01-20T10:00:00.000Z')`
+    ).run();
+  });
+}
+
 export function initDb(customPath = null) {
   if (dbConn) return dbConn;
   const isVercel = Boolean(process.env.VERCEL);
@@ -362,6 +432,7 @@ export function initDb(customPath = null) {
   } else {
     syncReferenceData(dbConn);
   }
+  seedDemoAccounts(dbConn);
   return dbConn;
 }
 
